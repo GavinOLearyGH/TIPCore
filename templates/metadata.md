@@ -1,0 +1,3 @@
+# Browser identity / metadata
+
+Use the canonical name and descriptor from the registry. Keep accurate availability, local original crest icons (ICO 16/32/48, PNG 32/48, Apple 180), existing manifest ID/scope/start_url, existing data, product theme-color, truthful description and verified absolute social URL/image. For existing PWAs use 192/512 and separate maskable 512, preserving install identities. Create product-specific social images only from approved assets. Do not copy another app's start URL, service worker or social imagery. Do not create a PWA merely for browser identity. Preview noindex is retained as applicable. Do not publish the internal demo.

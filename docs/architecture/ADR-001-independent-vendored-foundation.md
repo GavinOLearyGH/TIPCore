@@ -1,0 +1,8 @@
+# ADR-001: Independent products, shared vendored foundation
+Status: Approved direction; implementation candidate (18 December 2026).
+
+TIPCore is internal, not a fourth pillar or a shared backend. Registry is the only source of discovery destinations. Generated local copies are immutable release snapshots. Registry and component updates do not auto-deploy consumers. Each product independently records current source SHA, product version, Core version, registry version and design-system version. New destinations must be reviewed, checked and accurately labeled; future hosts require explicit allowlist changes. Product versions and Core versions evolve separately. MAJOR breaking, MINOR compatible additions, PATCH fixes. No runtime dependency, shared account, database, gameplay, analytics or storage migration.
+
+Environment public uses production URL if available, else the approved public preview URL. Explicit test uses the preview URL when present. Do not use hostname inference. Coming Soon cannot launch. Special Events and TGN remain TIPDaily-related features. TIPDaily and TIPCoach share an existing repository and hosting scope; do not split or alter during this foundation. Existing browser storage and service workers are not changed.
+
+TIPDaily release hold: do not deploy mobile redesign or navigation to production through TIPmas; after Jan 6 2027 Eastern and final results confirmation, reconcile live and preview builds and obtain separate approval. Preserve all modes, pin/weather rotation, scoring, databases, events and TIPmas directory. Rollback consumer overlays with their own release record; never clear storage or revert legitimate scoring data.

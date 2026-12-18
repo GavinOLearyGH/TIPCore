@@ -1,0 +1,9 @@
+# Changelog
+
+## 0.1.0 — Foundation candidate, 2026-12-18
+
+- Registry 1.0.0: ten destinations across three pillars/master brand, separate public/test routing, provenance and readiness.
+- V1.1 local tokens, exact pinned header CSS and approved identity exports.
+- Opt-in framework-independent header/menu with same-tab links, host navigation guard and no runtime fetch.
+- Dependency-free bundle build, checksums, source tests and internal demo.
+- No consumer integrations, product deployments, storage or games modified. Phase 3 requires separate approval.

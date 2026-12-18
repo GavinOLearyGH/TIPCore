@@ -1,0 +1,22 @@
+{
+  "productId": null,
+  "productVersion": null,
+  "designSystemVersion": "1.1.0",
+  "tipCoreVersion": null,
+  "registryVersion": null,
+  "pinnedCoreCommit": null,
+  "productCommit": null,
+  "environment": null,
+  "previewUrl": null,
+  "validation": {
+    "registry": "NOT TESTED",
+    "mobile": "NOT TESTED",
+    "accessibility": "NOT TESTED",
+    "statePersistence": "NOT TESTED",
+    "productRegression": "NOT TESTED",
+    "publicDestinations": "NOT TESTED"
+  },
+  "exceptions": [],
+  "rollback": null,
+  "productionApproval": null
+}

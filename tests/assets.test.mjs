@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";import {readFile} from "node:fs/promises";import {createHash} from "node:crypto";
+const rows=JSON.parse(await readFile(new URL("../assets/identity/provenance.json",import.meta.url),"utf8"));
+for(const row of rows)test("pinned crest export "+row.path,async()=>{const bytes=await readFile(new URL("../"+row.path,import.meta.url));const sha=createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex");assert.equal(sha,row.gitBlobSha)});
+test("pinned V1.1 normal header CSS",async()=>{const bytes=await readFile(new URL("../components/app-header/tip-shell-v1.1.css",import.meta.url));assert.equal(createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex"),"79280ecba740acdbbb65e864954540d683297169")});
