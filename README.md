@@ -1,0 +1,25 @@
+# TIPCore — The Irish Par
+
+Internal shared technical foundation, candidate **0.1.0**. Design System **1.1.0**. Registry **1.0.0**. Phase 2 approval: independent repository only, 18 December 2026.
+
+One brand. Shared standards. Independent products.
+
+## Contents
+- registry/products.json — definitive editable registry; schema + semantic validator.
+- design/ — locally vendored approved V1.1 tokens and reference components.
+- components/ — shared normal header and optional discovery menu.
+- assets/identity/ — pinned master crest and browser/install exports.
+- templates/ — metadata and release record.
+- demo/ — internal local-only navigation example.
+- scripts/ and tests/ — dependency-free Node 20+ checks and build.
+
+## Local preview and release
+Run `npm run check` (no npm install required). This generates a local registry module and a deterministic checksummed dist/ bundle. Serve the repository or dist/ using a local HTTP server, then open demo/index.html. Do not publish the demo or deploy any product. After CI succeeds, download the build artifact and vendor only agreed files from that pinned commit. No runtime CDN, cross-product fetch or production deployment. GitHub Pages is deliberately not configured.
+
+## Adoption (not authorised in Phase 2)
+Each product owns its home route, theme aliases, save semantics, settings, active gameplay/session and release process. Copy the registry, design and component files from the same pinned version (keep relative paths). Mount the header only on agreed normal entry screens. Explicitly select environment public (default) or test. Product-specific hooks must protect real unsaved work. No shared storage or database. No simultaneous release. A future approved TIPDots pilot must pass visual, gameplay and match persistence tests before cross-app rollout. TIPDaily production is frozen through TIPmas and separate live reconciliation/approval.
+
+## Source and limits
+V1.1 pinned TIPCoach reference: https://github.com/GavinOLearyGH/TIPOS_V3.0/tree/587f2550afe3dc3eea30d06462a52290d7c76aee. Original CSS and asset provenance are retained.
+
+Registry source/deployment evidence comes from the read-only 18 Dec audit; production service reachability/availability is not newly certified. Browser/device/assistive technology validation pending. TIPCoach descriptor stays at governing Tell · Ask · Explore; its existing Ask-first UX is not modified. TIPDots appearance remains product-specific. Neither master design references nor existing repos are modified in this phase.
