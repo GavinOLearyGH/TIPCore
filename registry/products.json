@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "registryVersion": "1.0.0",
+  "registryVersion": "1.0.1",
   "asOf": "2026-12-18",
   "designSystemVersion": "1.1.0",
-  "evidenceNote": "Read-only source and GitHub Pages deployment audit, 18 December 2026. Production destinations and readiness from existing records; not a new live-browser certification. Re-verify before publication. This is an internal registry, not a live service.",
+  "evidenceNote": "Metadata refresh following approved Phase 3 TIPDots pilot and Phase 4 Pages-only rollout, 18 December 2026. Names, visibility, status, descriptors, routing and order are unchanged from registry 1.0.0. Source commits for published previews updated; production destinations/readiness are not a new live-service certification. Consumer pins stay on the tested 0.1.0 bundle.",
   "brand": {
     "name": "The Irish Par",
     "tagline": "Golf. Beyond the Course.",
@@ -53,8 +53,9 @@
       "repository": "GavinOLearyGH/TIP_Website_v3.2.3",
       "sourcePath": "v4-preview/",
       "productVersion": "V4.3.1 package baseline",
-      "sourceCommit": "acdb45f9a3aec03115db81477e5f21b26cd0ef5f",
-      "evidence": "https://github.com/GavinOLearyGH/TIP_Website_v3.2.3/actions/runs/50167175236"
+      "sourceCommit": "3b33f88a1b47fd27e8fc671428b025d476f6a66b",
+      "evidence": "https://github.com/GavinOLearyGH/TIP_Website_v3.2.3/actions/runs/50357437381",
+      "note": "Phase 4 preview-only navigation alignment on original product version; TIPCore 0.1.0 and Registry 1.0.0 pinned. TIPDots listing in v4-preview only; production package unchanged."
     },
     {
       "id": "tipdaily",
@@ -90,8 +91,9 @@
       "repository": "GavinOLearyGH/TIPWars",
       "sourcePath": ".",
       "productVersion": "0.26.1",
-      "sourceCommit": "143bc751111bc428e81ed426bb25ceebb7bfe64e",
-      "evidence": "https://github.com/GavinOLearyGH/TIPWars/actions/runs/50207738576"
+      "sourceCommit": "9717a64595ba87fc38de9d04a29b43215a974a37",
+      "evidence": "https://github.com/GavinOLearyGH/TIPWars/actions/runs/50357240254",
+      "note": "Phase 4 preview-only navigation alignment on original product version; TIPCore 0.1.0 and Registry 1.0.0 pinned. No gameplay, content or saved data changes."
     },
     {
       "id": "tipdots",
@@ -107,10 +109,10 @@
       "previewUrl": "https://gavinolearygh.github.io/TIPDots/",
       "repository": "GavinOLearyGH/TIPDots",
       "sourcePath": ".",
-      "productVersion": "0.1H.1",
-      "sourceCommit": "1dad4ca99c6a913206f320b66dcc8b7e3a693656",
-      "evidence": "https://github.com/GavinOLearyGH/TIPDots/actions/runs/50341773718",
-      "note": "Foundation uses Heritage tokens; retain actual game theme, rules, 2×3 compact table and storage. No rollout authorised."
+      "productVersion": "0.1H.2",
+      "sourceCommit": "826f02a93edb790ed640a98c7d3bd4dfc155f6d8",
+      "evidence": "https://github.com/GavinOLearyGH/TIPDots/actions/runs/50355141953",
+      "note": "Approved Phase 3 pilot: navigation-only; gameplay baseline 0.1H.1, unchanged compact 2×3 table and storage. TIPCore 0.1.0 pinned."
     },
     {
       "id": "special-events",
@@ -183,9 +185,9 @@
       "repository": "GavinOLearyGH/TIPOS_V3.0",
       "sourcePath": ".",
       "productVersion": "Phase 3C",
-      "sourceCommit": "49c36aa44a74497f3806b6db32d40430c488d992",
-      "evidence": "https://github.com/GavinOLearyGH/TIPOS_V3.0/actions/runs/50219172255",
-      "note": "Governing V1.1 descriptor unchanged pending separate wording approval. Ask-first workflow untouched."
+      "sourceCommit": "b856864e9a09b648f5b4eeaaec63388727113431",
+      "evidence": "https://github.com/GavinOLearyGH/TIPOS_V3.0/actions/runs/50357306071",
+      "note": "Governing V1.1 descriptor unchanged pending separate wording approval. Ask-first workflow untouched. Phase 4 preview-only navigation alignment on original product version; TIPCore 0.1.0 and Registry 1.0.0 pinned. No gameplay, content or saved data changes."
     },
     {
       "id": "tip7",
@@ -202,9 +204,9 @@
       "repository": "GavinOLearyGH/TIP7_v0.1",
       "sourcePath": ".",
       "productVersion": "0.4",
-      "sourceCommit": "a5a31eb4eeca4b4b218e45b5a5d81c4d14ba1d0f",
-      "evidence": "https://github.com/GavinOLearyGH/TIP7_v0.1/actions/runs/50175103567",
-      "note": "Professional content review pending."
+      "sourceCommit": "7d9e9559d04db1672f07c88904157d46d02445c0",
+      "evidence": "https://github.com/GavinOLearyGH/TIP7_v0.1/actions/runs/50357244742",
+      "note": "Professional content review pending. Phase 4 preview-only navigation alignment on original product version; TIPCore 0.1.0 and Registry 1.0.0 pinned. No gameplay, content or saved data changes."
     },
     {
       "id": "tip9",
@@ -221,9 +223,9 @@
       "repository": "GavinOLearyGH/TIP9_v0.1",
       "sourcePath": ".",
       "productVersion": "0.4",
-      "sourceCommit": "fa45d2b78b58f7bc428cdc5b6b5be843b4b876b7",
-      "evidence": "https://github.com/GavinOLearyGH/TIP9_v0.1/actions/runs/50175103570",
-      "note": "Professional content review pending."
+      "sourceCommit": "ebc7730d757292068ac051562683f5dabef5ca46",
+      "evidence": "https://github.com/GavinOLearyGH/TIP9_v0.1/actions/runs/50357248930",
+      "note": "Professional content review pending. Phase 4 preview-only navigation alignment on original product version; TIPCore 0.1.0 and Registry 1.0.0 pinned. No gameplay, content or saved data changes."
     }
   ]
 }

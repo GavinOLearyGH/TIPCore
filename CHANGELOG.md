@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — Registry metadata refresh, 2026-12-18
+
+- Registry 1.0.1 records approved TIPDots pilot and Phase 4 preview deployments; no catalog or component behavior changes.
+- Consumers remain pinned to tested TIPCore 0.1.0 / Registry 1.0.0. No automatic updates or production rollout.
+
 ## 0.1.0 — Foundation candidate, 2026-12-18
 
 - Registry 1.0.0: ten destinations across three pillars/master brand, separate public/test routing, provenance and readiness.
