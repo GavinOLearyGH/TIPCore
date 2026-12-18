@@ -23,3 +23,7 @@ Each product owns its home route, theme aliases, save semantics, settings, activ
 V1.1 pinned TIPCoach reference: https://github.com/GavinOLearyGH/TIPOS_V3.0/tree/587f2550afe3dc3eea30d06462a52290d7c76aee. Original CSS and asset provenance are retained.
 
 Registry source/deployment evidence comes from the 18 Dec audit and Phase 3/4 preview deployments; production service reachability/availability is not newly certified. Browser/device/assistive technology validation pending. TIPCoach descriptor stays at governing Tell · Ask · Explore; its existing Ask-first UX is not modified. TIPDots appearance remains product-specific. Master design references, gameplay, live production services and player data remain unchanged.
+
+### Phase 5B
+
+TIPCore 0.1.3 / Registry 1.1.0. `menuProductIds` is the authoritative ordered seven-product switcher; brand home and embedded capability records stay registered but are excluded. Pages routing uses the exact GitHub Pages host. Vendor independently; no remote runtime dependency. Production deployment remains on hold.

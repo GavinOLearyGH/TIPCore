@@ -8,8 +8,8 @@ test("only exact Pages host routes TIPDaily links to its registered preview; lab
  const snapshot=JSON.stringify(registry);
  const projected=registryForHost(registry,PREVIEW_HOST);
  assert.deepEqual(validateRegistry(projected),[]);
- for(const p of registry.products.filter(p=>p.id!=="tipdaily")) {
-  const flatten=r=>[menuModel(r,p.id).home,...menuModel(r,p.id).groups.flatMap(g=>g.products)];
+ for(const p of registry.products.filter(p=>p.id!=="tipdaily"&&registry.menuProductIds.includes(p.id))) {
+  const flatten=r=>menuModel(r,p.id).groups.flatMap(g=>g.products);
   const actual=flatten(projected), before=flatten(registry);
   assert.equal(actual.find(x=>x.id==="tipdaily").href,daily.previewUrl);
   assert.equal(actual.find(x=>x.id==="tipdaily").status,registry.statuses["playable-preview"]);

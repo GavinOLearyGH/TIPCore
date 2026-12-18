@@ -1,4 +1,4 @@
-/** TIPCore 0.1.2 — explicit preview-only TIPDaily routing during the TIPmas freeze.
+/** TIPCore 0.1.3 — explicit preview-only TIPDaily routing during the TIPmas freeze.
  * Canonical registry is immutable; only the exact GitHub Pages host receives a
  * preview projection. Other destinations and production status are unchanged.
  * Remove/replace this policy only after a separately approved production release.

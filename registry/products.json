@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "1.0.0",
-  "registryVersion": "1.0.1",
+  "schemaVersion": "1.1.0",
+  "registryVersion": "1.1.0",
   "asOf": "2026-12-18",
   "designSystemVersion": "1.1.0",
-  "evidenceNote": "Metadata refresh following approved Phase 3 TIPDots pilot and Phase 4 Pages-only rollout, 18 December 2026. Names, visibility, status, descriptors, routing and order are unchanged from registry 1.0.0. Source commits for published previews updated; production destinations/readiness are not a new live-service certification. Consumer pins stay on the tested 0.1.0 bundle.",
+  "evidenceNote": "Phase 5B: canonical seven-product switcher; retained website, Special Events and TGN as registry records, not menu destinations. GitHub Pages previews only; production freeze through TIPmas. Product versions denote existing feature baselines; navigation version is independent.",
   "brand": {
     "name": "The Irish Par",
     "tagline": "Golf. Beyond the Course.",
@@ -154,21 +154,22 @@
     },
     {
       "id": "tipstudio",
-      "name": "TIP Studio",
-      "descriptor": "Build the Bag.",
+      "name": "TIPStudio",
+      "descriptor": "Build the Bag",
       "pillar": "studio",
       "type": "service",
       "theme": "heritage",
       "order": 1,
       "visible": true,
-      "status": "existing-service",
-      "productionUrl": "https://www.theirishpar.com/studio/",
-      "previewUrl": "https://gavinolearygh.github.io/TIP_Website_v3.2.3/v4-preview/studio/",
-      "repository": "GavinOLearyGH/TIP_Website_v3.2.3",
-      "sourcePath": "v4-preview/studio/",
-      "productVersion": null,
-      "sourceCommit": "acdb45f9a3aec03115db81477e5f21b26cd0ef5f",
-      "evidence": "https://github.com/GavinOLearyGH/TIP_Website_v3.2.3/blob/acdb45f9a3aec03115db81477e5f21b26cd0ef5f/v4-preview/studio/index.html"
+      "status": "product-preview",
+      "productionUrl": null,
+      "previewUrl": "https://gavinolearygh.github.io/TIPStudio/",
+      "repository": "GavinOLearyGH/TIPStudio",
+      "sourcePath": ".",
+      "productVersion": "0.1.0",
+      "sourceCommit": "e21bbf68f9f77b610115ed1a0657b5ad5392de66",
+      "evidence": "https://github.com/GavinOLearyGH/TIPStudio/actions/runs/50362409552",
+      "note": "Standalone Phase 5A preview. Existing website Studio service remains unchanged; no production app release."
     },
     {
       "id": "tipcoach",
@@ -227,5 +228,14 @@
       "evidence": "https://github.com/GavinOLearyGH/TIP9_v0.1/actions/runs/50357248930",
       "note": "Professional content review pending. Phase 4 preview-only navigation alignment on original product version; TIPCore 0.1.0 and Registry 1.0.0 pinned. No gameplay, content or saved data changes."
     }
+  ],
+  "menuProductIds": [
+    "tipdaily",
+    "tipwars",
+    "tipdots",
+    "tipstudio",
+    "tipcoach",
+    "tip7",
+    "tip9"
   ]
 }

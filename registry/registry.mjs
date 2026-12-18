@@ -3,7 +3,7 @@ export function validateRegistry(r){
  const validString=v=>typeof v==="string"&&v.trim().length>0;
  const validUrl=v=>v===null||(typeof v==="string"&&/^https:\/\/(?:www\.theirishpar\.com|gavinolearygh\.github\.io|github\.com)(?:\/[^\s\\]*)?$/.test(v));
  const validId=v=>typeof v==="string"&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v);
- fail(r.schemaVersion==="1.0.0","Unsupported registry schema");
+ fail(r.schemaVersion==="1.1.0","Unsupported registry schema");
  fail(Array.isArray(r.pillars)&&Array.isArray(r.products),"Missing arrays");
  if(!Array.isArray(r.pillars)||!Array.isArray(r.products))return problems;
  const pillarIds=new Set(),pillarOrders=new Set(),ids=new Set(),names=new Set(),orders=new Set();
@@ -30,6 +30,9 @@ export function validateRegistry(r){
  }
  const home=r.products.find(p=>p.id===r.brand?.homeId);
  fail(!!home&&home.pillar===null&&home.type==="website"&&home.visible,"Missing master destination");
+ const allowed=r.menuProductIds;
+ fail(Array.isArray(allowed)&&allowed.length>0&&new Set(allowed).size===allowed.length,"Invalid menu membership");
+ if(Array.isArray(allowed)){const ordered=[...r.pillars].sort((a,b)=>a.order-b.order).flatMap(g=>r.products.filter(p=>p.pillar===g.id&&p.visible&&allowed.includes(p.id)).sort((a,b)=>a.order-b.order).map(p=>p.id));fail(JSON.stringify(ordered)===JSON.stringify(allowed),"Menu membership must contain only visible pillar products in order");}
  return problems;
 }
 
@@ -44,7 +47,7 @@ export function menuModel(registry,currentId,environment="public"){
  if(!registry.products.some(p=>p.id===currentId))throw new Error("Unknown current product: "+currentId);
  if(!["public","test"].includes(environment))throw new Error("Invalid environment; choose public or test explicitly.");
  const item=p=>({id:p.id,name:p.name,descriptor:p.descriptor,status:registry.statuses[p.status],current:p.id===currentId,href:p.id===currentId?null:destination(p,environment)});
- const home=registry.products.find(p=>p.id===registry.brand.homeId&&p.visible);
- const groups=[...registry.pillars].sort((a,b)=>a.order-b.order).map(p=>({...p,products:registry.products.filter(x=>x.visible&&x.pillar===p.id).sort((a,b)=>a.order-b.order).map(item)})).filter(p=>p.products.length);
- return {home:home?item(home):null,groups};
+ const ids=new Set(registry.menuProductIds);
+ const groups=[...registry.pillars].sort((a,b)=>a.order-b.order).map(p=>({...p,products:registry.products.filter(x=>x.visible&&ids.has(x.id)&&x.pillar===p.id).sort((a,b)=>a.order-b.order).map(item)})).filter(p=>p.products.length);
+ return {home:null,groups};
 }

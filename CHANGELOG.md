@@ -1,3 +1,7 @@
+## 0.1.3 — Phase 5B (2026-12-18)
+
+Registry 1.1.0 defines the seven-product menu independently of retained website and embedded capability records. Standalone TIPStudio preview replaces website destination in the switcher. TIPDaily exact Pages-host override retained. No production release.
+
 # Changelog
 
 ## 0.1.2 — TIPmas preview-only routing, 2026-12-18

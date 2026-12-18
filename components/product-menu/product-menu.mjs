@@ -1,4 +1,4 @@
-/** TIPCore 0.1.0 — V1.1 optional in-flow disclosure; host owns state and navigation guards. */
+/** TIPCore 0.1.3 — V1.1 optional in-flow disclosure; host owns state and navigation guards. */
 import {menuModel,validateRegistry} from "../../registry/registry.mjs";
 import {registry} from "../../registry/products.generated.mjs";
 const NS="http://www.w3.org/2000/svg";
