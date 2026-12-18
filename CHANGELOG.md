@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 — TIPmas preview-only routing, 2026-12-18
+
+- Exact GitHub Pages host routes only TIPDaily discovery to its recorded preview and labels it Playable Preview.
+- Canonical registry 1.0.1 and live URL unchanged; production/local/other hosts retain the official live route.
+- New independently vendorable routing policy; consumers retain their tested 0.1.0 menu and CSS pin.
+
 ## 0.1.1 — Registry metadata refresh, 2026-12-18
 
 - Registry 1.0.1 records approved TIPDots pilot and Phase 4 preview deployments; no catalog or component behavior changes.

@@ -1,6 +1,6 @@
 # TIPCore — The Irish Par
 
-Internal shared technical foundation, **0.1.1** (metadata-only). Design System **1.1.0**. Registry **1.0.1**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. All deployed apps retain their tested 0.1.0 / 1.0.0 local pin.
+Internal shared technical foundation, **0.1.2** (TIPmas preview-routing policy). Design System **1.1.0**. Registry **1.0.1**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
 
 One brand. Shared standards. Independent products.
 
@@ -17,7 +17,7 @@ One brand. Shared standards. Independent products.
 Run `npm run check` (no npm install required). This generates a local registry module and a deterministic checksummed dist/ bundle. Serve the repository or dist/ using a local HTTP server, then open demo/index.html. Do not publish the demo or deploy any product. After CI succeeds, download the build artifact and vendor only agreed files from that pinned commit. No runtime CDN, cross-product fetch or production deployment. GitHub Pages is deliberately not configured.
 
 ## Adoption and release boundaries
-Each product owns its home route, theme aliases, save semantics, settings, active gameplay/session and release process. Copy the registry, design and component files from the same pinned version (keep relative paths). Mount the header only on agreed normal entry screens. Explicitly select environment public (default) or test. Product-specific hooks must protect real unsaved work. No shared storage or database. No simultaneous release. The approved TIPDots pilot and subsequent Phase 4 preview deployments passed automated regressions; physical-device sign-off is still required for broader release. TIPDaily production is frozen through TIPmas and separate live reconciliation/approval.
+Each product owns its home route, theme aliases, save semantics, settings, active gameplay/session and release process. Copy the registry, design and component files from the same pinned version (keep relative paths). Mount the header only on agreed normal entry screens. Explicitly select environment public (default) or test. Product-specific hooks must protect real unsaved work. No shared storage or database. No simultaneous release. The approved TIPDots pilot and subsequent Phase 4 preview deployments passed automated regressions; physical-device sign-off is still required for broader release. TIPDaily production is frozen through TIPmas and separate live reconciliation/approval. On the exact GitHub Pages host, the 0.1.2 shared routing policy projects only TIPDaily to its registered preview; all other hosts retain canonical public routing. No automatic date-based cutover.
 
 ## Source and limits
 V1.1 pinned TIPCoach reference: https://github.com/GavinOLearyGH/TIPOS_V3.0/tree/587f2550afe3dc3eea30d06462a52290d7c76aee. Original CSS and asset provenance are retained.
