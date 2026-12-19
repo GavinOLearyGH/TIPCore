@@ -13,10 +13,11 @@ for(const [name,engine] of [['Chromium',chromium],['WebKit',webkit]]){
   await page.setContent('<html data-tip-theme="development" data-tip-focus="0.1.4"><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>'+tokens+'\n'+css+'</style></head><body style="background:var(--tip-bg);color:var(--tip-text)"><main tabindex="-1"><h1 tabindex="-1">Nine balls. One purpose.</h1><button id="start">Start</button><a href="#x">Link</a><input aria-label="Name"><select aria-label="Option"><option>One</option></select><textarea aria-label="Note"></textarea><div tabindex="0" role="button">Card</div><h2 tabindex="0">Tabbable heading</h2><h3 tabindex="-1" role="button">Interactive heading</h3><h4 tabindex="-1">Temporary focus</h4><button id="open">Dialog</button><dialog><button id="close">Close</button></dialog></main><script>document.getElementById("open").onclick=()=>document.querySelector("dialog").showModal();document.getElementById("close").onclick=()=>document.querySelector("dialog").close();</script></body></html>');
   const style=async loc=>loc.evaluate(e=>({active:document.activeElement===e,style:getComputedStyle(e).outlineStyle,width:getComputedStyle(e).outlineWidth,color:getComputedStyle(e).outlineColor}));
   await page.keyboard.press('Tab');for(const sel of ['h1','main','h4']){
-    const el=page.locator(sel);await el.focus();if(sel==='h4')await el.evaluate(e=>e.removeAttribute('tabindex'));const s=await style(el);assert.equal(s.active,true,sel);assert.equal(s.style,'none',sel);
+    const el=page.locator(sel);await el.focus();if(sel==='h4')await el.evaluate(e=>e.addEventListener('blur',()=>e.removeAttribute('tabindex'),{once:true}));const s=await style(el);assert.equal(s.active,true,sel);assert.equal(s.style,'none',sel);
   }
   // Use keyboard modality before focus transfer and each interactive type.
   await page.keyboard.press('Tab');
+  assert.equal(await page.locator('h4').getAttribute('tabindex'),null,'temporary tabindex restored only after blur');
   for(const sel of ['#start','a','input','select','textarea','[role=button][tabindex="0"]','h2','h3']){
     const el=page.locator(sel);await el.focus();const s=await style(el);assert.equal(s.active,true,sel);assert.equal(s.style,'solid',sel);assert.equal(s.width,'3px');assert.equal(s.color,'rgb(215, 241, 113)');
   }
