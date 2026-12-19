@@ -36,3 +36,6 @@ Registry 1.1.0 defines the seven-product menu independently of retained website 
 - Opt-in framework-independent header/menu with same-tab links, host navigation guard and no runtime fetch.
 - Dependency-free bundle build, checksums, source tests and internal demo.
 - No consumer integrations, product deployments, storage or games modified. Phase 3 requires separate approval.
+
+## 0.1.7 — TIP Games activity awareness
+- Activity Status 1.1.0: optional expiry and fixed resume targets, allowlisted sources, legacy Dots compatibility and server-confirmed Weekly receipt binding.
