@@ -1,10 +1,11 @@
 {
   "name": "tipcore",
-  "version": "0.1.7",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "scripts": {
     "generate": "node scripts/build.mjs",
+    "generate:course-fixtures": "node scripts/generate-course-fixtures.mjs",
     "test": "node --test tests/*.test.mjs",
     "check": "npm run generate && npm test"
   },

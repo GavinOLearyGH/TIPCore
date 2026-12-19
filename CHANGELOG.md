@@ -1,3 +1,10 @@
+# 0.2.0 — Course Data Contract 1.0.0 (2026-12-19)
+
+- Approved Strategy V1.5 additive course contract: strict JSON schemas; permanent course/hole identity, archive version/digest, independent engine/provider compatibility, immutable conditions/context, scoped occurrence/record keys, IANA local-day windows and future resume descriptor.
+- Two invented non-playable three-hole course families, archived layout/geometry revision and mock public/private/hybrid/event variants; no actual golf geometry or real player data.
+- Native ESM utilities, deterministic checksummed bundle, automated contract and backward-compatibility checks, ADR and TIPDaily Platform V0.1B handoff.
+- Registry 1.2.0, Activity Status 1.1.0, Design System 1.1.0 and all original consumer slices unchanged. No consumer deployment, course construction, engine extraction, authentication, production migration or data access.
+
 ## 0.1.5 — TIP Training brand alignment (2026-12-19)
 
 ## 0.1.6

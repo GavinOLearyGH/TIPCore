@@ -1,6 +1,6 @@
 # TIPCore — The Irish Par
 
-Internal shared technical foundation, **0.1.7** (TIP Games activity awareness). Design System **1.1.0**. Registry **1.2.0**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
+Internal shared technical foundation, **0.2.0** (Course Data Contract 1.0.0). Design System **1.1.0**. Registry **1.2.0**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
 
 One brand. Shared standards. Independent products.
 
@@ -10,6 +10,7 @@ One brand. Shared standards. Independent products.
 - components/ — shared normal header and optional discovery menu.
 - assets/identity/ — pinned master crest and browser/install exports.
 - activity/ — Activity Status 1.1.0; independent compatibility slice.
+- [course/1.0.0/](course/1.0.0/README.md) — neutral, versioned course package/context schemas, utilities and synthetic fixtures; no gameplay, authentication, storage or consumer rollout.
 - templates/ — metadata and release record.
 - demo/ — internal local-only navigation example.
 - scripts/ and tests/ — dependency-free Node 20+ checks and build.
@@ -40,3 +41,7 @@ Public pillars: TIP Games — Play the Game; TIP Studio — Build the Bag; TIP T
 ### Activity Status v1.1.0 (0.1.7)
 
 TIPClubhouse reads lightweight, expiring product-owned summaries for TIPDots, TIPWars and TIPDaily Pages. Direct resume always revalidates in the originating game; an expired or invalid link must never create an attempt. Legacy TIPDots records remain readable. Optional same-origin activity summaries: [contract and integration](activity/README.md). Existing registry and design pins are unchanged.
+
+### Course Data Contract (0.2.0)
+
+Strategy V1.5. Additive, independent contract 1.0.0; all old assets, UI, registry, routing and Activity Status files retain their original bytes. See [contract reference](course/1.0.0/README.md), [ADR-002](docs/architecture/ADR-002-course-data-contract.md) and [formal V0.1B handoff](docs/architecture/TIPDaily-Platform-V0.1B-handoff.md). The bundle is a development artifact, not a public Pages site. Synthetic mock access policies are not security. No consumer release is authorized by this commit.
