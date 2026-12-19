@@ -1,16 +1,16 @@
 # TIPDaily Platform V0.1B — Multi-Course Foundation implementation handoff
 
-**19 December 2026 | TIPCore 0.2.0 / Course Data Contract 1.0.0 | Separate platform approval required**
+**19 December 2026 | TIPCore 0.2.0 / Course Data Contract 1.0.0 | Roadmap revision 2**
 
-This handoff completes the TIPCore-only workstream. It does not authorize or implement a consumer release.
+This handoff completes the TIPCore-only workstream. V0.1B and the subsequent independent V0.2A engine extraction are approved as sequential tasks for the dedicated TIPDaily Platform workstream; neither is implemented by this documentation update. V0.1B must pass its acceptance gate before extraction begins. See the [revised roadmap](TIPDaily-Platform-roadmap.md).
 
 ## Approved inputs
 
 - Platform baseline: [V0.1A commit 0f474b28](https://github.com/GavinOLearyGH/TIPDailyPlatform/tree/0f474b28) (0.1.0-alpha.1). Existing Pages: https://gavinolearygh.github.io/TIPDailyPlatform/.
-- Source: [TIPCore repository](https://github.com/GavinOLearyGH/TIPCore). Select the immutable 0.2.0 implementation commit identified in the release report, not mutable main. Verify bundle SHA-256 manifest; vendor `course/1.0.0/` locally with provenance. Preserve Platform's existing 0.1.7 shared UI/registry/Activity pins, 1.1.0 design, no runtime fetch/CDN. The course slice may be independently pinned at 0.2.0.
-- Pinned Springhaven reference engine 0.3.0-8fab16d21f (reference-only; source b19a34243c050cda1acfbd1901477c6a7e0c462e). Do not integrate/extract it in this phase. The fixture engine descriptor identity is not this engine.
+- Source: [TIPCore repository](https://github.com/GavinOLearyGH/TIPCore). Select the [immutable 0.2.0 implementation commit 72b611e9dcf4b3d46fa4c9e799623980d3314aed](https://github.com/GavinOLearyGH/TIPCore/tree/72b611e9dcf4b3d46fa4c9e799623980d3314aed), not mutable main or this documentation-only revision. Verify bundle SHA-256 manifest; vendor `course/1.0.0/` locally with provenance. Preserve Platform's existing 0.1.7 shared UI/registry/Activity pins, 1.1.0 design, no runtime fetch/CDN. The course slice may be independently pinned at 0.2.0.
+- Pinned Springhaven reference engine 0.3.0-8fab16d21f (reference-only; source b19a34243c050cda1acfbd1901477c6a7e0c462e). Do not integrate/extract it in V0.1B. The fixture engine descriptor identity is not this engine. V0.2A extracts neutral technology once into a separately versioned engine module owned by TIPDaily Platform; no ongoing Springhaven dependency, synchronization, data sharing or automatic backports.
 
-## V0.1B permitted scope, pending separate approval
+## V0.1B approved scope
 
 1. Review the [contract reference](../../course/1.0.0/README.md) and schema files. Record exact Core source SHA and course module version/hash in Platform's release manifest. Vendor local pure module and only approved synthetic fixtures. Verify package/asset checksums and exact fixture provider/build from independently pinned configuration. No new product menu/registry/Activity changes.
 2. Implement a neutral course catalog and explicit course selection/route resolver, stable ID separate from slug. Load two fake course IDs, both owning local numbers 1, 2, 3; allow current/historical revisions. Unknown explicit course, route, layout, version, engine/provider, digest or missing archived artifact must fail safely: no Springhaven/default fallback. Package archive/context is immutable. Do not use live data or call network.
@@ -34,10 +34,10 @@ This handoff completes the TIPCore-only workstream. It does not authorize or imp
 | Packaging/UI | Explicit allowlist, no production calls/URLs/data/real geometry; mobile/desktop and keyboard/touch smoke; preserve V0.1A UI and all other apps |
 | Regression | Platform baseline 8 tests plus new contract-integration tests; deterministic distribution; use exact reference read-only; no unapproved deployments |
 
-Record test counts, source and dist checksums, preview URL if separately approved, unresolved limitations, and delivery status. Push only the separately approved Platform preview implementation, not live website, Springhaven, TIPmas, or other repositories.
+Record test counts, source and dist checksums, preview URL, unresolved limitations, and delivery status. Push only the approved Platform preview implementation, not live website, Springhaven, TIPmas, or other repositories. Commit and verify V0.1B before beginning V0.2A; stop and report any blocking gate failure.
 
-## Not approved
+## Not approved within V0.1B
 
-Real playable engine, extraction, scoring/leaderboards or competition service, TIPLinks hole design, real course catalogs/assets, auth/My TIP, database, production links/services, migrations, player or membership records, shared activity publication/Clubhouse consumer, real private hosting or memberships. Existing Springhaven and TIPmas remain protected. V0.2 is separate shared-engine extraction/parity; V0.3 synthetic playable proof; V0.4 TIPLinks design only after explicit gates.
+Real playable engine, extraction, scoring/leaderboards or competition service, TIPLinks hole design, real course catalogs/assets, auth/My TIP, database, production links/services, migrations, player or membership records, shared activity publication/Clubhouse consumer, real private hosting or memberships. Existing Springhaven and TIPmas remain completely separate and protected. Extraction is prohibited within V0.1B, but approved for the next independent V0.2A milestone after its exit gate passes. V0.2B generic course construction/loading framework, V0.3 synthetic playable proof and V0.4 TIPLinks require separate approval.
 
 **One ecosystem. Independent products. Shared standards.**

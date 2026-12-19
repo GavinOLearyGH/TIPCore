@@ -19,3 +19,7 @@ No live changes, Springhaven migration, TIPmas, production data, auth, real cour
 ## Release
 
 TIPCore 0.2.0 / Course Contract 1.0.0 / Registry 1.2.0 / Activity Status 1.1.0 / DS 1.1.0. Existing version pins unchanged. The locally built dist manifest records exact file hashes; no deployment. New schema version or incompatible provider/build must be explicitly reviewed.
+
+## Roadmap clarification — 19 December 2026
+
+Springhaven is a one-time read-only technology/parity reference, not a runtime, data or release dependency. After approved V0.1B isolation gates pass, V0.2A establishes an independently versioned engine module within TIPDaily Platform, without modifying Springhaven or requiring it to inherit future features/fixes. V0.2B generic construction/loading framework and later gameplay/course construction require separate approvals. See [roadmap revision 2](TIPDaily-Platform-roadmap.md). Documentation only; the Course Data Contract 1.0.0 implementation pin and all existing consumer pins remain unchanged.

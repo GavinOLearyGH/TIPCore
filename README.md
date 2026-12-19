@@ -45,3 +45,7 @@ TIPClubhouse reads lightweight, expiring product-owned summaries for TIPDots, TI
 ### Course Data Contract (0.2.0)
 
 Strategy V1.5. Additive, independent contract 1.0.0; all old assets, UI, registry, routing and Activity Status files retain their original bytes. See [contract reference](course/1.0.0/README.md), [ADR-002](docs/architecture/ADR-002-course-data-contract.md) and [formal V0.1B handoff](docs/architecture/TIPDaily-Platform-V0.1B-handoff.md). The bundle is a development artifact, not a public Pages site. Synthetic mock access policies are not security. No consumer release is authorized by this commit.
+
+### TIPDaily Platform roadmap (revision 2)
+
+See the [approved development roadmap](docs/architecture/TIPDaily-Platform-roadmap.md) and [updated V0.1B handoff](docs/architecture/TIPDaily-Platform-V0.1B-handoff.md). Springhaven is a read-only one-time reference, permanently independent of the new platform's engine and release cycle. The contract implementation remains pinned to commit `72b611e9dcf4b3d46fa4c9e799623980d3314aed`; this documentation update does not change 0.2.0 or any consumer component.
