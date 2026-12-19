@@ -1,6 +1,6 @@
 # TIPCore — The Irish Par
 
-Internal shared technical foundation, **0.1.5** (TIP Training brand alignment). Design System **1.1.0**. Registry **1.2.0**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
+Internal shared technical foundation, **0.1.7** (TIP Games activity awareness). Design System **1.1.0**. Registry **1.2.0**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
 
 One brand. Shared standards. Independent products.
 
@@ -9,6 +9,7 @@ One brand. Shared standards. Independent products.
 - design/ — locally vendored approved V1.1 tokens and reference components.
 - components/ — shared normal header and optional discovery menu.
 - assets/identity/ — pinned master crest and browser/install exports.
+- activity/ — Activity Status 1.1.0; independent compatibility slice.
 - templates/ — metadata and release record.
 - demo/ — internal local-only navigation example.
 - scripts/ and tests/ — dependency-free Node 20+ checks and build.
@@ -17,7 +18,7 @@ One brand. Shared standards. Independent products.
 Run `npm run check` (no npm install required). This generates a local registry module and a deterministic checksummed dist/ bundle. Serve the repository or dist/ using a local HTTP server, then open demo/index.html. Do not publish the demo or deploy any product. After CI succeeds, download the build artifact and vendor only agreed files from that pinned commit. No runtime CDN, cross-product fetch or production deployment. GitHub Pages is deliberately not configured.
 
 ## Adoption and release boundaries
-Each product owns its home route, theme aliases, save semantics, settings, active gameplay/session and release process. Copy the registry, design and component files from the same pinned version (keep relative paths). Mount the header only on agreed normal entry screens. Explicitly select environment public (default) or test. Product-specific hooks must protect real unsaved work. No shared storage or database. No simultaneous release. The approved TIPDots pilot and subsequent Phase 4 preview deployments passed automated regressions; physical-device sign-off is still required for broader release. TIPDaily production is frozen through TIPmas and separate live reconciliation/approval. On the exact GitHub Pages host, the 0.1.2 shared routing policy projects only TIPDaily to its registered preview; all other hosts retain canonical public routing. No automatic date-based cutover.
+Each product owns its home route, theme aliases, save semantics, settings, active gameplay/session and release process. Copy the registry, design and component files from the same pinned version (keep relative paths). Mount the header only on agreed normal entry screens. Explicitly select environment public (default) or test. Product-specific hooks must protect real unsaved work. No shared gameplay storage or database; optional same-origin activity metadata only. No simultaneous release. The approved TIPDots pilot and subsequent Phase 4 preview deployments passed automated regressions; physical-device sign-off is still required for broader release. TIPDaily production is frozen through TIPmas and separate live reconciliation/approval. On the exact GitHub Pages host, the 0.1.2 shared routing policy projects only TIPDaily to its registered preview; all other hosts retain canonical public routing. No automatic date-based cutover.
 
 ## Source and limits
 V1.1 pinned TIPCoach reference: https://github.com/GavinOLearyGH/TIPOS_V3.0/tree/587f2550afe3dc3eea30d06462a52290d7c76aee. Original CSS and asset provenance are retained.
@@ -36,6 +37,6 @@ Vendor `design/focus.css` locally, load it after product CSS, and add `data-tip-
 
 Public pillars: TIP Games — Play the Game; TIP Studio — Build the Bag; TIP Training — Build the Player. The named offering is TIPTraining, the internal pillar ID stays `tipos`. Pin the 1.2.0 registry locally; existing URLs, IDs, menu membership, routing, renderer and focus pins are unchanged. Seven products remain the only product launchers; TIPClubhouse is a shared return route on Pages, TIPDuel has no launch destination. Strategy V1.2 governs this label-only product rollout.
 
-### Activity Status v1.0.0
+### Activity Status v1.1.0 (0.1.7)
 
-Optional same-origin activity summaries: [contract and integration](activity/README.md). Existing registry and design pins are unchanged.
+TIPClubhouse reads lightweight, expiring product-owned summaries for TIPDots, TIPWars and TIPDaily Pages. Direct resume always revalidates in the originating game; an expired or invalid link must never create an attempt. Legacy TIPDots records remain readable. Optional same-origin activity summaries: [contract and integration](activity/README.md). Existing registry and design pins are unchanged.
