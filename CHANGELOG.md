@@ -1,3 +1,9 @@
+## 0.1.4 — Universal Focus Management (2026-12-18)
+
+- Locally vendorable, opt-in focus stylesheet; suppress browser rings only on programmatically focused non-interactive headings and marked transition landmarks.
+- Preserve visible keyboard rings, theme aliases, high-contrast mode, focus ownership and restoration.
+- Keep existing menu/registry pins and all product data/engines independent; no production or TIPmas release.
+
 ## 0.1.3 — Phase 5B (2026-12-18)
 
 Registry 1.1.0 defines the seven-product menu independently of retained website and embedded capability records. Standalone TIPStudio preview replaces website destination in the switcher. TIPDaily exact Pages-host override retained. No production release.

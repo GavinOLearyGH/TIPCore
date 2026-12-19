@@ -1,6 +1,6 @@
 # TIPCore — The Irish Par
 
-Internal shared technical foundation, **0.1.2** (TIPmas preview-routing policy). Design System **1.1.0**. Registry **1.0.1**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
+Internal shared technical foundation, **0.1.4** (Universal Focus Management). Design System **1.1.0**. Registry **1.1.0**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
 
 One brand. Shared standards. Independent products.
 
@@ -27,3 +27,7 @@ Registry source/deployment evidence comes from the 18 Dec audit and Phase 3/4 pr
 ### Phase 5B
 
 TIPCore 0.1.3 / Registry 1.1.0. `menuProductIds` is the authoritative ordered seven-product switcher; brand home and embedded capability records stay registered but are excluded. Pages routing uses the exact GitHub Pages host. Vendor independently; no remote runtime dependency. Production deployment remains on hold.
+
+### Universal Focus Management (0.1.4)
+
+Vendor `design/focus.css` locally, load it after product CSS, and add `data-tip-focus="0.1.4"` to the document root. The focus slice is independently pinnable; existing menu/registry pins and each product release remain independent. Use the product's approved `--tip-focus` theme token, with a scoped `--tip-focus-color` only for contrasting surfaces. Retain programmatic heading focus and native or app-managed dialog/menu restoration. See [the focus standard](docs/architecture/universal-focus.md). TIPDaily preview entry screens only; TIPmas and production remain frozen.
