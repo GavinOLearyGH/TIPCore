@@ -11,6 +11,7 @@ export function validateRegistry(r){
   fail(validId(p.id)&&!pillarIds.has(p.id),"Invalid/duplicate pillar "+p.id);pillarIds.add(p.id);
   fail(Number.isInteger(p.order)&&p.order>0&&!pillarOrders.has(p.order),"Invalid/duplicate pillar order "+p.id);pillarOrders.add(p.order);
   fail(validString(p.name)&&validString(p.promise),"Invalid pillar labels "+p.id);
+  fail(p.offeringName===undefined||validString(p.offeringName),"Invalid named offering "+p.id);
  }
  for(const p of r.products){
   fail(validId(p.id)&&!ids.has(p.id),"Invalid/duplicate product "+p.id);ids.add(p.id);

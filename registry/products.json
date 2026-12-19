@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
-  "registryVersion": "1.1.0",
-  "asOf": "2026-12-18",
+  "registryVersion": "1.2.0",
+  "asOf": "2026-12-19",
   "designSystemVersion": "1.1.0",
   "evidenceNote": "Phase 5B: canonical seven-product switcher; retained website, Special Events and TGN as registry records, not menu destinations. GitHub Pages previews only; production freeze through TIPmas. Product versions denote existing feature baselines; navigation version is independent.",
   "brand": {
@@ -24,7 +24,8 @@
     },
     {
       "id": "tipos",
-      "name": "TIPOS",
+      "name": "TIP Training",
+      "offeringName": "TIPTraining",
       "promise": "Build the Player",
       "order": 3
     }

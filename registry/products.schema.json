@@ -45,7 +45,10 @@
           "name",
           "promise",
           "order"
-        ]
+        ],
+        "properties": {
+          "offeringName": { "type": "string", "minLength": 1, "description": "Optional public named-offering spelling; name remains the displayed pillar label." }
+        }
       }
     },
     "statuses": {

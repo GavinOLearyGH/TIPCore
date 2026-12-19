@@ -1,3 +1,8 @@
+## 0.1.5 — TIP Training brand alignment (2026-12-19)
+
+- Registry 1.2.0: customer-facing pillar name TIP Training and named offering TIPTraining; immutable internal tipos ID.
+- No route, status, menu membership, renderer, focus token or product behavior changes. Preserve TIPmas freeze; TIPDuel remains proposed.
+
 ## 0.1.4 — Universal Focus Management (2026-12-18)
 
 - Locally vendorable, opt-in focus stylesheet; suppress browser rings only on programmatically focused non-interactive headings and marked transition landmarks.
