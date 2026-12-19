@@ -35,3 +35,7 @@ Vendor `design/focus.css` locally, load it after product CSS, and add `data-tip-
 ### TIP Training (0.1.5)
 
 Public pillars: TIP Games — Play the Game; TIP Studio — Build the Bag; TIP Training — Build the Player. The named offering is TIPTraining, the internal pillar ID stays `tipos`. Pin the 1.2.0 registry locally; existing URLs, IDs, menu membership, routing, renderer and focus pins are unchanged. Seven products remain the only product launchers; TIPClubhouse is a shared return route on Pages, TIPDuel has no launch destination. Strategy V1.2 governs this label-only product rollout.
+
+### Activity Status v1.0.0
+
+Optional same-origin activity summaries: [contract and integration](activity/README.md). Existing registry and design pins are unchanged.

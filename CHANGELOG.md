@@ -1,5 +1,8 @@
 ## 0.1.5 — TIP Training brand alignment (2026-12-19)
 
+## 0.1.6
+- Add independent Activity Status v1.0.0 contract and tests; no registry, design or existing product changes.
+
 - Registry 1.2.0: customer-facing pillar name TIP Training and named offering TIPTraining; immutable internal tipos ID.
 - No route, status, menu membership, renderer, focus token or product behavior changes. Preserve TIPmas freeze; TIPDuel remains proposed.
 
