@@ -1,6 +1,6 @@
 # TIPCore — The Irish Par
 
-Internal shared technical foundation, **0.2.0** (Course Data Contract 1.0.0). Design System **1.1.0**. Registry **1.2.0**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
+Internal shared technical foundation, **0.3.0** (Registry 1.3.0, Activity Status 1.2.0). Design System **1.1.0**. Registry **1.3.0**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
 
 One brand. Shared standards. Independent products.
 
@@ -9,7 +9,7 @@ One brand. Shared standards. Independent products.
 - design/ — locally vendored approved V1.1 tokens and reference components.
 - components/ — shared normal header and optional discovery menu.
 - assets/identity/ — pinned master crest and browser/install exports.
-- activity/ — Activity Status 1.1.0; independent compatibility slice.
+- activity/ — Activity Status 1.2.0; independent compatibility slice.
 - [course/1.0.0/](course/1.0.0/README.md) — neutral, versioned course package/context schemas, utilities and synthetic fixtures; no gameplay, authentication, storage or consumer rollout.
 - templates/ — metadata and release record.
 - demo/ — internal local-only navigation example.
@@ -49,3 +49,7 @@ Strategy V1.5. Additive, independent contract 1.0.0; all old assets, UI, registr
 ### TIPDaily Platform roadmap (revision 2)
 
 See the [approved development roadmap](docs/architecture/TIPDaily-Platform-roadmap.md) and [updated V0.1B handoff](docs/architecture/TIPDaily-Platform-V0.1B-handoff.md). Springhaven is a read-only one-time reference, permanently independent of the new platform's engine and release cycle. The contract implementation remains pinned to commit `72b611e9dcf4b3d46fa4c9e799623980d3314aed`; this documentation update does not change 0.2.0 or any consumer component.
+
+### TIPPuzzle registry and Activity Awareness (0.3.0)
+
+Registry 1.3.0 adds TIPPuzzle as the fourth TIP Games and eighth product launcher (Heritage; Golf Logic Puzzles; Playable Preview; no production URL). Activity Status 1.2.0 reads the deployed 1.1.0 generic producer’s existing v1 metadata and validates the daily ID/source binding, current Eastern Time date/weekend schedule, exact next-midnight expiry, and source fingerprint. No migration, board parsing or writes. All old product records, component and Course Contract 1.0.0 pins remain unchanged. See [TIPClubhouse handoff](docs/architecture/TIPPuzzle-TIPClubhouse-handoff.md) and [verification](docs/qa/tippuzzle-registry-activity-verification.md). Adopt independently only after approval; no product deployments in this release.

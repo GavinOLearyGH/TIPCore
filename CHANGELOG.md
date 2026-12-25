@@ -1,3 +1,10 @@
+# 0.3.0 — TIPPuzzle Registry & Activity Awareness (2026-12-24)
+
+- Master Product Registry 1.3.0: additive official TIPPuzzle record, Playable Preview (Heritage, Golf Logic Puzzles), menu immediately after TIPDots; no production URL. Existing records, status vocabulary, pillar and routing standards unchanged. Schema 1.1.0 remains compatible.
+- Activity Status 1.2.0: same v1 wire schema and generic publish/read/fingerprint functions; fourth allowlisted game. Validate canonical daily target, exact source key, ET date/difficulty schedule, exclusive DST-aware midnight expiry and source fingerprint. Product chooses recency and validates/restores its own board; no consumer save parsing or writeback.
+- Course Data Contract 1.0.0, Design System 1.1.0 and existing menu/focus/routing components unchanged. Preserve legacy regression behavior and hash-verified historical snapshots for authorized changed files.
+- Independent consumer adoption, TIPClubhouse handoff, no production or Pages deployment. No TIPPuzzle inventory, gameplay, archive or player data changes.
+
 # 0.2.0 — Course Data Contract 1.0.0 (2026-12-19)
 
 - Approved Strategy V1.5 additive course contract: strict JSON schemas; permanent course/hole identity, archive version/digest, independent engine/provider compatibility, immutable conditions/context, scoped occurrence/record keys, IANA local-day windows and future resume descriptor.

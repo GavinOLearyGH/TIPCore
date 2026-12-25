@@ -247,18 +247,25 @@ test('mock policy fails closed for unknown policy, wrong realm, malformed reques
   assert.equal((await access(a,{...pPublic,policy:{...pPublic.policy,version:'2.0.0'}},request(a))).allowed,false);
   assert.equal((await access(a,{...pPublic,simulationOnly:false},request(a))).allowed,false);
 });
-test('all protected legacy contract, registry, UI, asset and test files are byte-identical to 0.1.7',async()=>{
+test('0.1.7 protected bytes retained at original paths or explicit approved compatibility snapshots',async()=>{
   const baseline=JSON.parse(await readFile(new URL('../course/1.0.0/legacy-baseline.json',import.meta.url),'utf8'));
-  for(const [path,hash] of Object.entries(baseline.sha256)) assert.equal(await C.sha256Bytes(new Uint8Array(await readFile(new URL('../'+path,import.meta.url)))),hash,path);
+  // 0.3.0 supersedes only these four historical files. The original release
+  // guard remains an exact hash check for every other protected path.
+  const superseded=new Set(['activity/README.md','activity/status-v1.mjs','registry/products.json','tests/registry.test.mjs']);
+  for(const [path,hash] of Object.entries(baseline.sha256)) {
+    const stored=superseded.has(path)?'tests/fixtures/legacy-0.1.7/'+path+(path==='tests/registry.test.mjs'?'.snapshot':''):path;
+    assert.equal(await C.sha256Bytes(new Uint8Array(await readFile(new URL('../'+stored,import.meta.url)))),hash,stored);
+  }
 });
 test('generated local distribution manifest includes exact course slice checksums',async t=>{
   // npm test can run without building; npm run check exercises dist assertions.
   let manifest;
   try{manifest=JSON.parse(await readFile(new URL('../dist/bundle-manifest.json',import.meta.url),'utf8'));}catch(e){if(e.code==='ENOENT'){t.skip('Run npm run check to generate distribution');return;}throw e;}
-  assert.equal(manifest.tipCoreVersion,'0.2.0');
+  assert.equal(manifest.tipCoreVersion,'0.3.0');
   assert.equal(manifest.courseContractVersion,'1.0.0');
-  assert.equal(manifest.registryVersion,'1.2.0');
+  assert.equal(manifest.registryVersion,'1.3.0');
   assert.equal(manifest.designSystemVersion,'1.1.0');
+  assert.equal(manifest.activityStatusVersion,'1.2.0');
   for(const [path,hash] of Object.entries(manifest.sha256))assert.equal(await C.sha256Bytes(new Uint8Array(await readFile(new URL('../dist/'+path,import.meta.url)))),hash,path);
   assert.ok(manifest.sha256['course/1.0.0/index.mjs']);
   assert.ok(manifest.sha256['course/1.0.0/fixtures/course-a-1.0.0.json']);
