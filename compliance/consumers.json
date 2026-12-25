@@ -1,0 +1,373 @@
+{
+  "schemaVersion": "1.0.0",
+  "asOf": "2026-12-25",
+  "required": {
+    "tipCore": "0.4.0",
+    "registry": "2.0.0",
+    "sourceCommit": "9585a2d2288be939eb9cf908695692afd55deae7"
+  },
+  "scope": "Navigation adoption only. Nine registered launchers plus Clubhouse; independent product and activity versions. This register records evidence, not runtime routing.",
+  "consumers": [
+    {
+      "id": "tipclubhouse",
+      "name": "TIPClubhouse",
+      "repo": "TIPClubhouse",
+      "previewUrl": "https://gavinolearygh.github.io/TIPClubhouse/",
+      "sourceCommit": "37b98cebb07ba825d4d799a3d37388fb6d194897",
+      "role": "hub",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "adoption": "previously-aligned",
+      "previewVerification": "verified",
+      "browserEvidence": "2026-12-25 public Pages menu, nine launchers, four pillars",
+      "qa": "Previously verified consumer release; unchanged in rollout"
+    },
+    {
+      "id": "tiplinks",
+      "name": "TIPLinks",
+      "repo": "TIPDailyPlatform",
+      "previewUrl": "https://gavinolearygh.github.io/TIPDailyPlatform/tiplinks-estate-vegetation/",
+      "role": "product",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "sourceCommit": "e82a9822bd7c88ac1ae12b0fb4a8f89887fda6c0",
+      "adoption": "previously-aligned",
+      "previewVerification": "verified",
+      "qa": "2026-12-25 public Pages menu verified; unchanged in rollout",
+      "workflowRuns": []
+    },
+    {
+      "id": "tipdaily",
+      "name": "TIPDaily Springhaven",
+      "repo": "TIPOS_V3.0",
+      "previewUrl": "https://gavinolearygh.github.io/TIPOS_V3.0/daily-challenge/",
+      "role": "product",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "sourceCommit": "85283f072732fa7a09ae9c3b09cc3ff0de358363",
+      "adoption": "source-adopted",
+      "previewVerification": "verified",
+      "qa": "Local navigation contracts passed; GitHub Actions Chromium and WebKit navigation checks and applicable product regression/deployment workflows succeeded.",
+      "workflowRuns": [
+        {
+          "id": 51789734898,
+          "name": "TIPDaily Activity Awareness",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPOS_V3.0/actions/runs/51789734898"
+        },
+        {
+          "id": 51789734856,
+          "name": "TIPCore navigation compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPOS_V3.0/actions/runs/51789734856"
+        },
+        {
+          "id": 51789733302,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPOS_V3.0/actions/runs/51789733302"
+        }
+      ],
+      "exception": "Preview navigation only; non-Pages legacy renderer, Springhaven engine, production deployment and TIPmas untouched.",
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px. Verified mobile test shell after fresh query; cached pre-release shell initially retained old menu."
+    },
+    {
+      "id": "tipwars",
+      "name": "TIPWars",
+      "repo": "TIPWars",
+      "previewUrl": "https://gavinolearygh.github.io/TIPWars/",
+      "role": "product",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "sourceCommit": "741b34d4192529c6dea3676ab882f8db36dfc2be",
+      "adoption": "source-adopted",
+      "previewVerification": "verified",
+      "qa": "Local navigation contracts passed; GitHub Actions Chromium and WebKit navigation checks and applicable product regression/deployment workflows succeeded.",
+      "workflowRuns": [
+        {
+          "id": 51789731939,
+          "name": "TIPCore navigation compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPWars/actions/runs/51789731939"
+        },
+        {
+          "id": 51789731910,
+          "name": "Test and Deploy TIPWars",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPWars/actions/runs/51789731910"
+        },
+        {
+          "id": 51789730342,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPWars/actions/runs/51789730342"
+        }
+      ],
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+    },
+    {
+      "id": "tipdots",
+      "name": "TIPDots",
+      "repo": "TIPDots",
+      "previewUrl": "https://gavinolearygh.github.io/TIPDots/",
+      "role": "product",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "sourceCommit": "50972f83fb7ddb99427d6a269961613501a299f4",
+      "adoption": "source-adopted",
+      "previewVerification": "verified",
+      "qa": "Local navigation contracts passed; GitHub Actions Chromium and WebKit navigation checks and applicable product regression/deployment workflows succeeded.",
+      "workflowRuns": [
+        {
+          "id": 51789737880,
+          "name": "TIPDots TIPCore pilot validation",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPDots/actions/runs/51789737880"
+        },
+        {
+          "id": 51789737882,
+          "name": "TIPCore navigation compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPDots/actions/runs/51789737882"
+        },
+        {
+          "id": 51789735970,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPDots/actions/runs/51789735970"
+        }
+      ],
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+    },
+    {
+      "id": "tippuzzle",
+      "name": "TIPPuzzle",
+      "repo": "TIPPuzzle",
+      "previewUrl": "https://gavinolearygh.github.io/TIPPuzzle/",
+      "role": "product",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "sourceCommit": "033e6da8e6d44fd0c2f50b802cc0c9d884fd01fb",
+      "adoption": "source-adopted",
+      "previewVerification": "verified",
+      "qa": "Local navigation contracts passed; GitHub Actions Chromium and WebKit navigation checks and applicable product regression/deployment workflows succeeded.",
+      "workflowRuns": [
+        {
+          "id": 51789747557,
+          "name": "TIPCore navigation compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPPuzzle/actions/runs/51789747557"
+        },
+        {
+          "id": 51789747487,
+          "name": "Verify and preview Bunker Blueprint",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPPuzzle/actions/runs/51789747487"
+        },
+        {
+          "id": 51789844112,
+          "name": "Verify and preview Bunker Blueprint",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "workflow_dispatch",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPPuzzle/actions/runs/51789844112"
+        }
+      ],
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+    },
+    {
+      "id": "tipstudio",
+      "name": "TIPStudio",
+      "repo": "TIPStudio",
+      "previewUrl": "https://gavinolearygh.github.io/TIPStudio/",
+      "role": "product",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "sourceCommit": "7714bc1943fcf095696730d2ecca6e347389bb91",
+      "adoption": "source-adopted",
+      "previewVerification": "verified",
+      "qa": "Local navigation contracts passed; GitHub Actions Chromium and WebKit navigation checks and applicable product regression/deployment workflows succeeded.",
+      "workflowRuns": [
+        {
+          "id": 51789746037,
+          "name": "TIPCore navigation compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPStudio/actions/runs/51789746037"
+        },
+        {
+          "id": 51789746013,
+          "name": "TIPStudio V0.2B validation",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPStudio/actions/runs/51789746013"
+        },
+        {
+          "id": 51789744385,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPStudio/actions/runs/51789744385"
+        }
+      ],
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+    },
+    {
+      "id": "tipcoach",
+      "name": "TIPCoach",
+      "repo": "TIPOS_V3.0",
+      "previewUrl": "https://gavinolearygh.github.io/TIPOS_V3.0/",
+      "role": "product",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "sourceCommit": "85283f072732fa7a09ae9c3b09cc3ff0de358363",
+      "adoption": "source-adopted",
+      "previewVerification": "verified",
+      "qa": "Local navigation contracts passed; GitHub Actions Chromium and WebKit navigation checks and applicable product regression/deployment workflows succeeded.",
+      "workflowRuns": [
+        {
+          "id": 51789734898,
+          "name": "TIPDaily Activity Awareness",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPOS_V3.0/actions/runs/51789734898"
+        },
+        {
+          "id": 51789734856,
+          "name": "TIPCore navigation compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPOS_V3.0/actions/runs/51789734856"
+        },
+        {
+          "id": 51789733302,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "runUrl": "https://github.com/GavinOLearyGH/TIPOS_V3.0/actions/runs/51789733302"
+        }
+      ],
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px. Verified after reload and service-worker refresh."
+    },
+    {
+      "id": "tip7",
+      "name": "TIP7",
+      "repo": "TIP7_v0.1",
+      "previewUrl": "https://gavinolearygh.github.io/TIP7_v0.1/",
+      "role": "product",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "sourceCommit": "c62d913aad7c4fc12c83746da8b07f920331139f",
+      "adoption": "source-adopted",
+      "previewVerification": "verified",
+      "qa": "Local navigation contracts passed; GitHub Actions Chromium and WebKit navigation checks and applicable product regression/deployment workflows succeeded.",
+      "workflowRuns": [
+        {
+          "id": 51789751886,
+          "name": "TIPCore navigation compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIP7_v0.1/actions/runs/51789751886"
+        },
+        {
+          "id": 51789750370,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "runUrl": "https://github.com/GavinOLearyGH/TIP7_v0.1/actions/runs/51789750370"
+        }
+      ],
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+    },
+    {
+      "id": "tip9",
+      "name": "TIP9",
+      "repo": "TIP9_v0.1",
+      "previewUrl": "https://gavinolearygh.github.io/TIP9_v0.1/",
+      "role": "product",
+      "requiredTipCore": "0.4.0",
+      "installedNavigationTipCore": "0.4.0",
+      "requiredRegistry": "2.0.0",
+      "installedRegistry": "2.0.0",
+      "sourceCommit": "171d33d28e2c305efcaeb0bcdda076df121c194b",
+      "adoption": "source-adopted",
+      "previewVerification": "verified",
+      "qa": "Local navigation contracts passed; GitHub Actions Chromium and WebKit navigation checks and applicable product regression/deployment workflows succeeded.",
+      "workflowRuns": [
+        {
+          "id": 51789757046,
+          "name": "TIP9 public Pages verification",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIP9_v0.1/actions/runs/51789757046"
+        },
+        {
+          "id": 51789757006,
+          "name": "TIPCore navigation compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "runUrl": "https://github.com/GavinOLearyGH/TIP9_v0.1/actions/runs/51789757006"
+        },
+        {
+          "id": 51789756278,
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "runUrl": "https://github.com/GavinOLearyGH/TIP9_v0.1/actions/runs/51789756278"
+        }
+      ],
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+    }
+  ]
+}

@@ -57,3 +57,7 @@ Registry 1.3.0 adds TIPPuzzle as the fourth TIP Games and eighth product launche
 ### Four-pillar ecosystem (0.4.0)
 
 [Architecture decision](docs/architecture/Four-Pillar-Ecosystem-V0.4.0.md) · [TIPClubhouse adoption handoff and roadmap](docs/architecture/TIPClubhouse-four-pillar-handoff.md) · [Verification](docs/qa/four-pillar-verification.md). Registry 2.0.0 adds TIPLinks (Heritage, Playable Preview) and reclassifies existing `tipdaily` as TIPDaily Springhaven under TIPGolf; technical identities, routes, saved data, Activity 1.2.0 and Course Contract 1.0.0 remain unchanged. V2 validator also reads v1.1 schema; vendor the schema, validator and generated catalog together. No TIPLinks Resume or production URL. The approved architecture applies only to this core phase; Strategy and governing brand documents remain unchanged.
+
+## Consumer adoption
+
+See the [Consumer Compliance Register](docs/architecture/Consumer-Compliance-Register.md) for navigation version adoption, release verification and preview protection.
