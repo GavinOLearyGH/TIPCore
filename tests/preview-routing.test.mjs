@@ -20,6 +20,6 @@ test("only exact Pages host routes TIPDaily links to its registered preview; lab
 test("production, local, lookalike and unspecified hosts retain official live route",()=>{
  for(const host of ["www.theirishpar.com","theirishpar.com","localhost","127.0.0.1","gavinolearygh.github.io.example.net","",null,undefined]){
   assert.equal(registryForHost(registry,host),registry);
-  assert.equal(menuModel(registryForHost(registry,host),"tipdots").groups[0].products[0].href,daily.productionUrl);
+  assert.equal(menuModel(registryForHost(registry,host),"tipdots").groups.flatMap(g=>g.products).find(p=>p.id==="tipdaily").href,daily.productionUrl);
  }
 });

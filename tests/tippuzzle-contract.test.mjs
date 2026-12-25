@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
-import {registry} from "../registry/products.generated.mjs";
+const registry=JSON.parse(await readFile(new URL("./fixtures/registry-1.3.0/products.json",import.meta.url),"utf8"));
 import {menuModel,validateRegistry,destination} from "../registry/registry.mjs";
 import {registryForHost,PREVIEW_HOST} from "../registry/preview-routing.mjs";
 import * as v12 from "../activity/status-v1.mjs";

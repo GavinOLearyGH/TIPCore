@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "1.1.0",
-  "registryVersion": "1.3.0",
+  "schemaVersion": "2.0.0",
+  "registryVersion": "2.0.0",
   "asOf": "2026-12-24",
   "designSystemVersion": "1.1.0",
-  "evidenceNote": "Eight-product switcher across three pillars. TIPPuzzle added immediately after TIPDots as Playable Preview; existing records, routes and statuses retained. Website, Special Events and TGN remain registry records, not menu destinations. GitHub Pages previews only; production freeze through TIPmas. Product versions denote existing feature baselines; navigation version is independent.",
+  "evidenceNote": "Four approved customer-facing pillars; nine ordered product launchers. Existing product destinations, statuses and themes remain pinned to their established evidence. TIPLinks launches its verified 18-hole independent practice preview; no production URL. TIPDaily Springhaven retains its legacy technical identity and URLs. Website, Special Events and TGN remain non-launcher records. No consumer deployment; production freeze through TIPmas.",
   "brand": {
     "name": "The Irish Par",
     "tagline": "Golf. Beyond the Course.",
@@ -11,23 +11,29 @@
   },
   "pillars": [
     {
-      "id": "games",
-      "name": "TIP Games",
-      "promise": "Play the Game",
+      "id": "golf",
+      "name": "TIPGolf",
+      "promise": "Play the Course",
       "order": 1
     },
     {
-      "id": "studio",
-      "name": "TIP Studio",
-      "promise": "Build the Bag",
+      "id": "games",
+      "name": "TIPGames",
+      "promise": "Play the Game",
       "order": 2
     },
     {
+      "id": "studio",
+      "name": "TIPStudio",
+      "promise": "Build the Bag",
+      "order": 3
+    },
+    {
       "id": "tipos",
-      "name": "TIP Training",
+      "name": "TIPTraining",
       "offeringName": "TIPTraining",
       "promise": "Build the Player",
-      "order": 3
+      "order": 4
     }
   ],
   "statuses": {
@@ -59,13 +65,32 @@
       "note": "Phase 4 preview-only navigation alignment on original product version; TIPCore 0.1.0 and Registry 1.0.0 pinned. TIPDots listing in v4-preview only; production package unchanged."
     },
     {
-      "id": "tipdaily",
-      "name": "TIPDaily",
-      "descriptor": "Daily Challenge",
-      "pillar": "games",
-      "type": "game",
+      "id": "tiplinks",
+      "name": "TIPLinks",
+      "descriptor": "Virtual Links Course",
+      "pillar": "golf",
+      "type": "course",
       "theme": "heritage",
       "order": 1,
+      "visible": true,
+      "status": "playable-preview",
+      "productionUrl": null,
+      "previewUrl": "https://gavinolearygh.github.io/TIPDailyPlatform/tiplinks-estate-vegetation/",
+      "repository": "GavinOLearyGH/TIPDailyPlatform",
+      "sourcePath": "scripts/estate-vegetation-preview-v10.mjs",
+      "productVersion": "Full Estate Landscape & Visual Identity V1.0 · Phase D",
+      "sourceCommit": "edc6e6dbbc61b5317bb1662893470f9f909306c5",
+      "evidence": "https://gavinolearygh.github.io/TIPDailyPlatform/tiplinks-estate-vegetation/",
+      "note": "Verified direct 18-hole independent practice launcher on Pages, 2026-12-24 ET; source reference is not a verified deployed commit. Daily-weather preview is separate; no official attempts, persistence, Activity Resume or production deployment approved."
+    },
+    {
+      "id": "tipdaily",
+      "name": "TIPDaily Springhaven",
+      "descriptor": "Daily Challenge",
+      "pillar": "golf",
+      "type": "game",
+      "theme": "heritage",
+      "order": 2,
       "visible": true,
       "status": "live",
       "productionUrl": "https://www.theirishpar.com/DailyChallenge/",
@@ -119,7 +144,7 @@
       "id": "special-events",
       "name": "Special Events",
       "descriptor": "Seasonal and signature-hole challenges",
-      "pillar": "games",
+      "pillar": null,
       "type": "capability",
       "theme": "heritage",
       "order": 4,
@@ -138,7 +163,7 @@
       "id": "tgn",
       "name": "TIP Golf News",
       "descriptor": "Scoring highlights and Pin Watch",
-      "pillar": "games",
+      "pillar": null,
       "type": "capability",
       "theme": "heritage",
       "order": 5,
@@ -250,6 +275,7 @@
     }
   ],
   "menuProductIds": [
+    "tiplinks",
     "tipdaily",
     "tipwars",
     "tipdots",

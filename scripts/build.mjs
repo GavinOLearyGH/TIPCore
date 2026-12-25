@@ -16,5 +16,5 @@ for(const file of ["README.md","CHANGELOG.md","package.json"])await cp(join(root
 const hashes={};async function walk(dir){for(const e of (await readdir(dir,{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))){const path=join(dir,e.name);if(e.isDirectory())await walk(path);else hashes[relative(dist,path).split("\\").join("/")]=createHash("sha256").update(await readFile(path)).digest("hex")}}
 await walk(dist);
 const version=JSON.parse(await readFile(join(root,"package.json"),"utf8")).version;
-await writeFile(join(dist,"bundle-manifest.json"),JSON.stringify({tipCoreVersion:version,registryVersion:registry.registryVersion,designSystemVersion:registry.designSystemVersion,courseContractVersion:COURSE_CONTRACT_VERSION,activityStatusVersion:ACTIVITY_VERSION,sha256:hashes},null,2)+"\n");
+await writeFile(join(dist,"bundle-manifest.json"),JSON.stringify({tipCoreVersion:version,registryVersion:registry.registryVersion,registrySchemaVersion:registry.schemaVersion,designSystemVersion:registry.designSystemVersion,courseContractVersion:COURSE_CONTRACT_VERSION,activityStatusVersion:ACTIVITY_VERSION,sha256:hashes},null,2)+"\n");
 console.log("Generated local bundle at dist/; no deployment performed.");

@@ -1,3 +1,11 @@
+# 0.4.0 — Four-Pillar Ecosystem Architecture (2026-12-24)
+
+- Master Product Registry/schema 2.0.0: TIPGolf — Play the Course, TIPGames — Play the Game, TIPStudio — Build the Bag, TIPTraining — Build the Player; ordered nine launchers. Retain internal `games`, `studio`, `tipos`; add `golf`.
+- Add TIPLinks as Heritage playable preview using verified 18-hole estate practice destination (no production URL). Rename existing `tipdaily` display name to TIPDaily Springhaven; retain legacy technical identity/type, routes, status, evidence and all activity keys. Keep neutral website, Special Events and TGN records out of menu.
+- Schema and semantic validator support legacy 1.1.0 snapshots as well as v2. Coordinate local catalog/schema/validator adoption; old pins remain independent. Bundle manifest now includes registry schema version.
+- Activity Status 1.2.0, Course Data Contract 1.0.0, Design System 1.1.0, renderer and routing byte-identical. No TIPLinks resume or platform persistence, no gameplay or consumer changes.
+- Read-only nine-preview audit, 120 automated compatibility tests and gated TIPClubhouse adoption roadmap. No production/Pages deployment, strategy or governing brand document edits.
+
 # 0.3.0 — TIPPuzzle Registry & Activity Awareness (2026-12-24)
 
 - Master Product Registry 1.3.0: additive official TIPPuzzle record, Playable Preview (Heritage, Golf Logic Puzzles), menu immediately after TIPDots; no production URL. Existing records, status vocabulary, pillar and routing standards unchanged. Schema 1.1.0 remains compatible.

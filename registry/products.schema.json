@@ -15,7 +15,10 @@
   ],
   "properties": {
     "schemaVersion": {
-      "const": "1.1.0"
+      "enum": [
+        "1.1.0",
+        "2.0.0"
+      ]
     },
     "registryVersion": {
       "type": "string",
@@ -47,7 +50,27 @@
           "order"
         ],
         "properties": {
-          "offeringName": { "type": "string", "minLength": 1, "description": "Optional public named-offering spelling; name remains the displayed pillar label." }
+          "offeringName": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Optional public named-offering spelling; name remains the displayed pillar label."
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "promise": {
+            "type": "string",
+            "minLength": 1
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1
+          }
         }
       }
     },
@@ -95,6 +118,7 @@
           "pillar": {
             "enum": [
               null,
+              "golf",
               "games",
               "studio",
               "tipos"
@@ -106,7 +130,8 @@
               "game",
               "capability",
               "service",
-              "development"
+              "development",
+              "course"
             ]
           },
           "theme": {
@@ -188,5 +213,147 @@
         }
       ]
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schemaVersion": {
+            "const": "1.1.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "products": {
+            "items": {
+              "properties": {
+                "pillar": {
+                  "enum": [
+                    null,
+                    "games",
+                    "studio",
+                    "tipos"
+                  ]
+                },
+                "type": {
+                  "not": {
+                    "const": "course"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schemaVersion": {
+            "const": "2.0.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "registryVersion": {
+            "pattern": "^2\\.\\d+\\.\\d+$"
+          },
+          "pillars": {
+            "minItems": 4,
+            "maxItems": 4,
+            "prefixItems": [
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "golf"
+                  },
+                  "name": {
+                    "const": "TIPGolf"
+                  },
+                  "promise": {
+                    "const": "Play the Course"
+                  },
+                  "order": {
+                    "const": 1
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "games"
+                  },
+                  "name": {
+                    "const": "TIPGames"
+                  },
+                  "promise": {
+                    "const": "Play the Game"
+                  },
+                  "order": {
+                    "const": 2
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "studio"
+                  },
+                  "name": {
+                    "const": "TIPStudio"
+                  },
+                  "promise": {
+                    "const": "Build the Bag"
+                  },
+                  "order": {
+                    "const": 3
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "tipos"
+                  },
+                  "name": {
+                    "const": "TIPTraining"
+                  },
+                  "promise": {
+                    "const": "Build the Player"
+                  },
+                  "order": {
+                    "const": 4
+                  }
+                }
+              }
+            ]
+          },
+          "products": {
+            "items": {
+              "if": {
+                "properties": {
+                  "type": {
+                    "const": "course"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "pillar": {
+                    "const": "golf"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
 }

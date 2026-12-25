@@ -1,8 +1,8 @@
 # TIPCore — The Irish Par
 
-Internal shared technical foundation, **0.3.0** (Registry 1.3.0, Activity Status 1.2.0). Design System **1.1.0**. Registry **1.3.0**. Phase 3 TIPDots pilot approved; Phase 4 preview rollout validated on 18 December 2026. Deployed apps retain their tested 0.1.0 / 1.0.0 menu pin and may pin registry/preview-routing.mjs from 0.1.2 independently.
+Internal shared technical foundation, **0.4.0** (Master Product Registry and schema **2.0.0**, Activity Status **1.2.0**, Course Data Contract **1.0.0**, Design System **1.1.0**). Four customer-facing pillars: TIPGolf · TIPGames · TIPStudio · TIPTraining. Nine customer-facing launchers. Existing apps retain their independently tested pins; no consumer rollout is authorized.
 
-One brand. Shared standards. Independent products.
+One ecosystem. Four pillars. Independent products. Shared standards.
 
 ## Contents
 - registry/products.json — definitive editable registry; schema + semantic validator.
@@ -53,3 +53,7 @@ See the [approved development roadmap](docs/architecture/TIPDaily-Platform-roadm
 ### TIPPuzzle registry and Activity Awareness (0.3.0)
 
 Registry 1.3.0 adds TIPPuzzle as the fourth TIP Games and eighth product launcher (Heritage; Golf Logic Puzzles; Playable Preview; no production URL). Activity Status 1.2.0 reads the deployed 1.1.0 generic producer’s existing v1 metadata and validates the daily ID/source binding, current Eastern Time date/weekend schedule, exact next-midnight expiry, and source fingerprint. No migration, board parsing or writes. All old product records, component and Course Contract 1.0.0 pins remain unchanged. See [TIPClubhouse handoff](docs/architecture/TIPPuzzle-TIPClubhouse-handoff.md) and [verification](docs/qa/tippuzzle-registry-activity-verification.md). Adopt independently only after approval; no product deployments in this release.
+
+### Four-pillar ecosystem (0.4.0)
+
+[Architecture decision](docs/architecture/Four-Pillar-Ecosystem-V0.4.0.md) · [TIPClubhouse adoption handoff and roadmap](docs/architecture/TIPClubhouse-four-pillar-handoff.md) · [Verification](docs/qa/four-pillar-verification.md). Registry 2.0.0 adds TIPLinks (Heritage, Playable Preview) and reclassifies existing `tipdaily` as TIPDaily Springhaven under TIPGolf; technical identities, routes, saved data, Activity 1.2.0 and Course Contract 1.0.0 remain unchanged. V2 validator also reads v1.1 schema; vendor the schema, validator and generated catalog together. No TIPLinks Resume or production URL. The approved architecture applies only to this core phase; Strategy and governing brand documents remain unchanged.
