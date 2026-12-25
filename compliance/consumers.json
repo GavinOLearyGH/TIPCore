@@ -22,7 +22,19 @@
       "adoption": "previously-aligned",
       "previewVerification": "verified",
       "browserEvidence": "2026-12-25 public Pages menu, nine launchers, four pillars",
-      "qa": "Previously verified consumer release; unchanged in rollout"
+      "qa": "Previously verified consumer release; unchanged in rollout",
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "37b98cebb07ba825d4d799a3d37388fb6d194897",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested"
+      }
     },
     {
       "id": "tiplinks",
@@ -38,7 +50,20 @@
       "adoption": "previously-aligned",
       "previewVerification": "verified",
       "qa": "2026-12-25 public Pages menu verified; unchanged in rollout",
-      "workflowRuns": []
+      "workflowRuns": [],
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "e82a9822bd7c88ac1ae12b0fb4a8f89887fda6c0",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested",
+        "note": "Existing compact Clubhouse return verified; no new Activity Resume certification."
+      }
     },
     {
       "id": "tipdaily",
@@ -81,7 +106,20 @@
         }
       ],
       "exception": "Preview navigation only; non-Pages legacy renderer, Springhaven engine, production deployment and TIPmas untouched.",
-      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px. Verified mobile test shell after fresh query; cached pre-release shell initially retained old menu."
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows ≥48px. Verified mobile test shell after fresh query; cached pre-release shell initially retained old menu.",
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "85283f072732fa7a09ae9c3b09cc3ff0de358363",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested",
+        "note": "Fresh Pages mobile test shell; legacy in-product header/title and production/non-Pages renderer remain protected. Canonical Live status differs from projected Pages Playable Preview."
+      }
     },
     {
       "id": "tipwars",
@@ -123,7 +161,19 @@
           "runUrl": "https://github.com/GavinOLearyGH/TIPWars/actions/runs/51789730342"
         }
       ],
-      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows ≥48px.",
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "741b34d4192529c6dea3676ab882f8db36dfc2be",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested"
+      }
     },
     {
       "id": "tipdots",
@@ -165,7 +215,19 @@
           "runUrl": "https://github.com/GavinOLearyGH/TIPDots/actions/runs/51789735970"
         }
       ],
-      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows ≥48px.",
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "50972f83fb7ddb99427d6a269961613501a299f4",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested"
+      }
     },
     {
       "id": "tippuzzle",
@@ -207,7 +269,19 @@
           "runUrl": "https://github.com/GavinOLearyGH/TIPPuzzle/actions/runs/51789844112"
         }
       ],
-      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows ≥48px.",
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "033e6da8e6d44fd0c2f50b802cc0c9d884fd01fb",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested"
+      }
     },
     {
       "id": "tipstudio",
@@ -249,7 +323,19 @@
           "runUrl": "https://github.com/GavinOLearyGH/TIPStudio/actions/runs/51789744385"
         }
       ],
-      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows ≥48px.",
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "7714bc1943fcf095696730d2ecca6e347389bb91",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested"
+      }
     },
     {
       "id": "tipcoach",
@@ -291,7 +377,20 @@
           "runUrl": "https://github.com/GavinOLearyGH/TIPOS_V3.0/actions/runs/51789733302"
         }
       ],
-      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px. Verified after reload and service-worker refresh."
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows ≥48px. Verified after reload and service-worker refresh.",
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "85283f072732fa7a09ae9c3b09cc3ff0de358363",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested",
+        "note": "Contextual Ask · Explore header is retained; menu uses canonical Tell · Ask · Explore."
+      }
     },
     {
       "id": "tip7",
@@ -325,7 +424,19 @@
           "runUrl": "https://github.com/GavinOLearyGH/TIP7_v0.1/actions/runs/51789750370"
         }
       ],
-      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows ≥48px.",
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "c62d913aad7c4fc12c83746da8b07f920331139f",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested"
+      }
     },
     {
       "id": "tip9",
@@ -367,7 +478,41 @@
           "runUrl": "https://github.com/GavinOLearyGH/TIP9_v0.1/actions/runs/51789756278"
         }
       ],
-      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows \u226548px."
+      "browserEvidence": "2026-12-25 public Pages menu: four pillars, nine ordered launchers, exact Pages hrefs, separate Clubhouse Home, correct current marker and rows ≥48px.",
+      "latestReview": {
+        "date": "2026-12-25",
+        "observedSourceHead": "171d33d28e2c305efcaeb0bcdda076df121c194b",
+        "sourceMatchesRecordedHead": true,
+        "pagesMenu": "verified",
+        "fourPillars": true,
+        "orderedLaunchers": 9,
+        "exactPreviewDestinations": true,
+        "closeFocusRestored": true,
+        "currentMarkerCorrect": true,
+        "physicalMobile": "not-tested"
+      }
     }
-  ]
+  ],
+  "governanceReview": {
+    "strategyVersion": "1.6",
+    "reviewedOn": "2026-12-25",
+    "designSystemVersion": "1.1.0",
+    "activityStatusVersion": "1.2.0",
+    "courseDataContractVersion": "1.0.0",
+    "scope": "Read-only fresh Pages navigation and source HEAD review; governing references aligned. No consumer/runtime or production changes.",
+    "runtimeReleaseCommit": "9585a2d2288be939eb9cf908695692afd55deae7",
+    "observedApplicationMenus": 10,
+    "verifiedApplicationMenus": 10,
+    "physicalDeviceTesting": "not-tested",
+    "assistiveTechnologyTesting": "not-tested",
+    "website": {
+      "repo": "TIP_Website_v3.2.3",
+      "observedSourceHead": "b7dac42a6ccbf75c25403e1cf79abcd27148e52b",
+      "previewUrl": "https://gavinolearygh.github.io/TIP_Website_v3.2.3/v4-preview/",
+      "observedNavigation": "older-three-pillar",
+      "previewVerification": "pending",
+      "scope": "Separate TIPWebsite preview-only adoption; not a product launcher. Live site untouched.",
+      "handoff": "docs/architecture/TIPWebsite-four-pillar-handoff.md"
+    }
+  }
 }

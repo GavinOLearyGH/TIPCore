@@ -1,6 +1,6 @@
 # TIPCore — The Irish Par
 
-Internal shared technical foundation, **0.4.0** (Master Product Registry and schema **2.0.0**, Activity Status **1.2.0**, Course Data Contract **1.0.0**, Design System **1.1.0**). Four customer-facing pillars: TIPGolf · TIPGames · TIPStudio · TIPTraining. Nine customer-facing launchers. Existing apps retain their independently tested pins; no consumer rollout is authorized.
+Internal shared technical foundation, **0.4.0** (Master Product Registry and schema **2.0.0**, Activity Status **1.2.0**, Course Data Contract **1.0.0**, Design System **1.1.0**). Four customer-facing pillars: TIPGolf · TIPGames · TIPStudio · TIPTraining. Nine customer-facing launchers. Existing apps retain their independently tested pins; the navigation rollout is complete on the ten application previews. Further releases require separate approval.
 
 One ecosystem. Four pillars. Independent products. Shared standards.
 
@@ -24,7 +24,7 @@ Each product owns its home route, theme aliases, save semantics, settings, activ
 ## Source and limits
 V1.1 pinned TIPCoach reference: https://github.com/GavinOLearyGH/TIPOS_V3.0/tree/587f2550afe3dc3eea30d06462a52290d7c76aee. Original CSS and asset provenance are retained.
 
-Registry source/deployment evidence comes from the 18 Dec audit and Phase 3/4 preview deployments; production service reachability/availability is not newly certified. Browser/device/assistive technology validation pending. TIPCoach descriptor stays at governing Tell · Ask · Explore; its existing Ask-first UX is not modified. TIPDots appearance remains product-specific. Master design references, gameplay, live production services and player data remain unchanged.
+Registry source/deployment evidence comes from the 18 Dec audit and Phase 3/4 preview deployments; production service reachability/availability is not newly certified. Browser/device/assistive technology validation pending. TIPCoach descriptor stays at governing Tell · Ask · Explore; its existing Ask-first UX is not modified. TIPDots appearance remains product-specific. Governance reference alignment is recorded below; gameplay, live production services and player data remain unchanged.
 
 ### Phase 5B
 
@@ -56,8 +56,12 @@ Registry 1.3.0 adds TIPPuzzle as the fourth TIP Games and eighth product launche
 
 ### Four-pillar ecosystem (0.4.0)
 
-[Architecture decision](docs/architecture/Four-Pillar-Ecosystem-V0.4.0.md) · [TIPClubhouse adoption handoff and roadmap](docs/architecture/TIPClubhouse-four-pillar-handoff.md) · [Verification](docs/qa/four-pillar-verification.md). Registry 2.0.0 adds TIPLinks (Heritage, Playable Preview) and reclassifies existing `tipdaily` as TIPDaily Springhaven under TIPGolf; technical identities, routes, saved data, Activity 1.2.0 and Course Contract 1.0.0 remain unchanged. V2 validator also reads v1.1 schema; vendor the schema, validator and generated catalog together. No TIPLinks Resume or production URL. The approved architecture applies only to this core phase; Strategy and governing brand documents remain unchanged.
+[Architecture decision](docs/architecture/Four-Pillar-Ecosystem-V0.4.0.md) · [TIPClubhouse adoption handoff and roadmap](docs/architecture/TIPClubhouse-four-pillar-handoff.md) · [Verification](docs/qa/four-pillar-verification.md). Registry 2.0.0 adds TIPLinks (Heritage, Playable Preview) and reclassifies existing `tipdaily` as TIPDaily Springhaven under TIPGolf; technical identities, routes, saved data, Activity 1.2.0 and Course Contract 1.0.0 remain unchanged. V2 validator also reads v1.1 schema; vendor the schema, validator and generated catalog together. No TIPLinks Resume or production URL. The approved architecture was subsequently ratified by Strategy V1.6; governing references are aligned without changing the runtime release.
 
 ## Consumer adoption
 
 See the [Consumer Compliance Register](docs/architecture/Consumer-Compliance-Register.md) for navigation version adoption, release verification and preview protection.
+
+### Strategy V1.6 alignment (25 December 2026)
+
+[Current architecture](docs/architecture/Four-Pillar-Ecosystem-V0.4.0.md) · [Fresh compliance evidence](docs/architecture/Consumer-Compliance-Register.md) · [TIPWebsite preview handoff](docs/architecture/TIPWebsite-four-pillar-handoff.md). Library design references retain V1.1.0 with the four-pillar naming amendment. The runtime source pin remains `9585a2d2288be939eb9cf908695692afd55deae7`. No new runtime or product version.

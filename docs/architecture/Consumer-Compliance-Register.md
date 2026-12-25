@@ -32,3 +32,26 @@ TIPCoach required another reload after its service-worker update. Springhaven’
 Springhaven's **Pages preview navigation only** is eligible; its independently deployed live game, original non-Pages menu, engine, gameplay, weather, saved progress, event code and TIPmas remain unchanged. The live website and its preview are not part of this rollout. TIPClubhouse and TIPLinks were already aligned and were not modified.
 
 Registry data and release 0.4.0 runtime code remain unchanged; register and conformance test are governance additions. Update this ledger after verifying each preview.
+
+## Strategy V1.6 consolidation — fresh review, 25 December 2026
+
+All ten current application Pages launchers (nine products plus the Clubhouse) were reviewed again against the pinned Registry 2.0.0. All nine independent consumer repositories were read-only checked; their current observed source heads match the recorded references (TIPDaily and TIPCoach share a repository). Source head agreement and browser observations are separate evidence; a live page alone does not prove a particular deployed Git SHA.
+
+| Check | Result |
+|---|---|
+| Four pillar labels / promises and nine products in exact order | 10/10 |
+| Exact projected Pages destinations and appropriate availability labels | 10/10 |
+| Correct current marker, including no product marked current in Clubhouse | 10/10 |
+| Separate Clubhouse return (TIPLinks compact link is an existing exception) | 10/10 |
+| Menu controls / rows at least 48 CSS px; close and restore focus | 10/10 |
+| Existing prior Chromium and WebKit navigation and applicable product regression evidence | Retained; see linked workflow runs |
+| Physical iPhone Safari / Android Chrome, installed PWA navigation/cache refresh, real VoiceOver/TalkBack | **NOT TESTED — release gate remains open** |
+| Fresh gameplay, private saves, live services, full assistive technology audit | Not re-executed in this read-only governance review; earlier regression evidence retained |
+
+TIPDaily Springhaven was observed in the Pages mobile test shell, not its live game. Its unchanged legacy product header/title and canonical live status are compatible with its preview navigation label **Playable Preview**. TIPCoach's contextual home descriptor **Ask · Explore** remains intentional; menu identity is **Tell · Ask · Explore**. TIPLinks keeps its compact Clubhouse return and registered URL; no Resume or official competition certification is implied. No product runtime was modified. No physical-device or production sign-off is claimed.
+
+**Website outstanding:** [TIPWebsite preview](https://gavinolearygh.github.io/TIP_Website_v3.2.3/v4-preview/) still displays the older three-pillar structure in the current read-only review. Repository `GavinOLearyGH/TIP_Website_v3.2.3`, observed head `b7dac42a6ccbf75c25403e1cf79abcd27148e52b`. The preview has older vendored navigation/registry references. This is a separate discovery surface, not an eleventh app consumer or tenth product launcher. Status **pending**; see [formal website handoff](TIPWebsite-four-pillar-handoff.md). Live website not changed or re-certified.
+
+**Physical testing gate:** On actual iPhone Safari and Android Chrome, test every launcher at normal entry: fresh load and returning cached/PWA session, exact grouping and destinations, touch target/reflow/safe-area, scrolling and dismissal, hardware keyboard/Escape where available, focus restoration, Back navigation, and VoiceOver/TalkBack landmarks/current labels. On sanctioned preview-only test profiles verify eligible Resume pills for existing four producers and their removal after completion/expiry, including ET boundary; do not create attempts or alter production data. Record device/OS/browser/build, screenshots, outcome, exception and approver per product. Existing activity contracts remain unchanged; no new Training or TIPLinks Resume is authorized.
+
+Governing references in the project Library (all 1.1.0, Strategy V1.6 amendment dated 25 December 2026): Brand & Product Design System, Visual Brand Guide, Technical Design Reference, Compliance Checklist. Retain the current runtime pin, existing headers, crest/theme tokens and accessibility. The ledger records the application observations separately from the canonical registry release provenance. No product or version increment necessary. Website adoption is separately approved and verified before updating its checkpoint.

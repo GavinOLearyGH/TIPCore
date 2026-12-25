@@ -1,6 +1,6 @@
 # TIPCore 0.4.0 — Four-Pillar Ecosystem Architecture
 
-Approved architectural direction, 24 December 2026 (Eastern Time). This decision governs this TIPCore-only release. The Strategic Product Plan V1.5 and governing brand/design documents are not edited; their three-pillar presentation is superseded for this phase only. Design System 1.1.0 remains the visual and accessibility baseline.
+Approved architectural direction, 24 December 2026 (Eastern Time); ratified by the 2027 Strategic Product Plan V1.6 and consolidated 25 December 2026. The four-pillar architecture now governs the ecosystem and the revised governing references in the project Library. Design System 1.1.0 remains the visual and accessibility baseline. The pinned 0.4.0 runtime release and Registry 2.0.0 are unchanged; this is a documentation and compliance checkpoint, not another product release.
 
 **The Irish Par — Golf. Beyond the Course.**
 
@@ -32,6 +32,8 @@ Canonical files: `registry/products.json`, `registry/products.schema.json` (sche
 
 TIPLinks is **Playable Preview**, Heritage, descriptor **Virtual Links Course**, no production URL. Default launcher is [the verified 18-hole independent practice view](https://gavinolearygh.github.io/TIPDailyPlatform/tiplinks-estate-vegetation/). This is the estate Phase D view with configurable conditions and an enabled Play hole action, not the platform/developer homepage. [Daily-weather preview](https://gavinolearygh.github.io/TIPDailyPlatform/tiplinks-daily-weather/) is a separate candidate: observed on the audit with missing locked forecast and disabled Play until practice conditions are selected. Use the reliable practice launcher for now; a future stable canonical course home requires platform owner approval and route verification. The source reference is [the Phase D generator](https://github.com/GavinOLearyGH/TIPDailyPlatform/blob/edc6e6dbbc61b5317bb1662893470f9f909306c5/scripts/estate-vegetation-preview-v10.mjs), not proof that this commit is the deployed build (its workflow was cancelled). Live preview verified separately. The latest platform baseline inspected was `58bea7d742f98d024306d9fe1571a41b5a01a1dc`; its release declares practice only, no persistence, official play or activity publishing. Retain those constraints.
 
+The preceding TIPLinks route/engine description records the original registry release evidence, not a claim about every later platform feature. The fresh 25 December review observed the same registered route serving the course player entry experience and the aligned menu. Registry productVersion/sourceCommit/note fields are historical provenance; the [consumer ledger](Consumer-Compliance-Register.md) records current observed source heads and preview evidence separately. No course persistence/official competition or Resume certification is inferred from a navigation review.
+
 On the exact Pages host, unchanged `registryForHost` projects only `tipdaily` to its existing Pages mobile-preview route with Playable Preview status. Canonical public Springhaven route remains the live URL. All other public/test destinations preserve their old routing policy; TIPLinks falls back to its preview in both modes because no production URL exists. No timed cutover or production release. See [verification](../qa/four-pillar-verification.md).
 
 ## Visual standards
@@ -52,3 +54,7 @@ Future gate (separate review and approval):
 4. Verify multiple simultaneous activities, two courses with identical dates/modes, cross-course denial, exact resume into correct round, older Springhaven and all four existing producers, storage failures, frontend navigation and accessibility. Course integration/Clubhouse consumption requires separate approval. No implementation now.
 
 One ecosystem. Four pillars. Independent products. Shared standards.
+
+## Strategy V1.6 governance consolidation
+
+The governing Brand & Product Design System, Visual Brand Guide, Technical Design Reference and Design Compliance Checklist (1.1.0, Strategy V1.6 amendment, 25 December 2026) are updated in the project Library. The latest [consumer register](Consumer-Compliance-Register.md) records a fresh read-only menu review of all nine launchers plus the Clubhouse. Website adoption remains a separately scoped preview-only workstream; use the [pinned TIPWebsite handoff](TIPWebsite-four-pillar-handoff.md). Physical devices, assistive technology and independent functional release acceptance remain separate. No new product versions, runtime changes or deployments are required for this consolidation.
