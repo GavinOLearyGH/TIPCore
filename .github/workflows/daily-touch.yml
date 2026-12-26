@@ -6,6 +6,7 @@ on:
       - 'tests/daily-touch-browser.mjs'
       - 'tests/daily-touch.test.mjs'
       - 'tests/daily-touch-expansion*.mjs'
+      - 'tests/daily-touch-transition*.mjs'
       - 'registry/**'
       - 'scripts/build.mjs'
       - '.github/workflows/daily-touch.yml'
@@ -26,3 +27,4 @@ jobs:
       - run: npx playwright install --with-deps chromium webkit
       - run: node tests/daily-touch-browser.mjs
       - run: node tests/daily-touch-expansion-browser.mjs
+      - run: node tests/daily-touch-transition-browser.mjs

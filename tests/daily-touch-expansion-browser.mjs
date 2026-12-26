@@ -32,7 +32,7 @@ try{
    const c=await browser.newContext(),old=await c.newPage(),fresh=await c.newPage();
    await Promise.all([old.goto(origin+'/fixture/pilot/'),fresh.goto(origin+'/fixture/clubhouse/')]);
    for(const [page,version] of [[old,'1.0.0'],[fresh,'1.1.0']])await page.evaluate(async({version,now,completedAt})=>{
-    const D=await import('/daily-touch/'+version+'/index.mjs');window.D=D;window.store=D.createIndexedDBStore();window.opts={now};
+    const D=await import('/dist/compatibility/registry-2.0.0/daily-touch/'+version+'/index.mjs');window.D=D;window.store=D.createIndexedDBStore();window.opts={now};
     window.event=(productId,key,type)=>D.createEvent({productId,activityType:type??D.QUALIFYING_ACTIVITIES[productId],completionKey:key,completedAt},{now});
     window.record=async(id,key,type)=>store.record(await event(id,key,type),opts);window.read=()=>store.read(opts);
    },{version,now:baseNow,completedAt});
@@ -54,11 +54,11 @@ try{
    assert.deepEqual(denied,[{status:'unavailable',summary:null},{status:'unavailable'}]);
    pass(engine,'storage denial never fabricates participation');
    await fresh.reload();
-   const reload=await fresh.evaluate(async now=>(await import('/daily-touch/1.1.0/index.mjs')).createIndexedDBStore().read({now}),baseNow);
+   const reload=await fresh.evaluate(async now=>(await import('/dist/compatibility/registry-2.0.0/daily-touch/1.1.0/index.mjs')).createIndexedDBStore().read({now}),baseNow);
    assert.equal(reload.summary.totalActivities,8);assert.equal(reload.status,'available');
    pass(engine,'same partition reload preserves mixed history');
    const isolated=await browser.newContext();
-   try{const p=await isolated.newPage();await p.goto(origin+'/fixture/isolated/');const r=await p.evaluate(async now=>(await import('/daily-touch/1.1.0/index.mjs')).createIndexedDBStore().read({now}),baseNow);assert.equal(r.summary.totalActivities,0);}finally{await isolated.close();}
+   try{const p=await isolated.newPage();await p.goto(origin+'/fixture/isolated/');const r=await p.evaluate(async now=>(await import('/dist/compatibility/registry-2.0.0/daily-touch/1.1.0/index.mjs')).createIndexedDBStore().read({now}),baseNow);assert.equal(r.summary.totalActivities,0);}finally{await isolated.close();}
    pass(engine,'separate context remains independent');
    await c.close();
   }finally{await browser.close();}

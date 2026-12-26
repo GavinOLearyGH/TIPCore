@@ -155,7 +155,8 @@
               "product-preview",
               "coming-soon",
               "existing-capability",
-              "existing-service"
+              "existing-service",
+              "legacy-preview"
             ]
           },
           "productionUrl": {
@@ -187,7 +188,31 @@
           "note": {
             "type": "string"
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "legacy-preview"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "visible": {
+                  "const": false
+                },
+                "productionUrl": {
+                  "type": "null"
+                },
+                "previewUrl": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ]
       }
     },
     "menuProductIds": {

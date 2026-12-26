@@ -33,7 +33,7 @@ try{
    const c=await browser.newContext(),a=await c.newPage(),b=await c.newPage();
    await Promise.all([a.goto(origin+'/fixture/puzzle/'),b.goto(origin+'/fixture/clubhouse/')]);
    for(const p of [a,b]) await p.evaluate(async ({now,completedAt})=>{
-    const D=await import('/daily-touch/1.0.0/index.mjs');
+    const D=await import('/dist/compatibility/registry-2.0.0/daily-touch/1.0.0/index.mjs');
     globalThis.D=D; globalThis.store=D.createIndexedDBStore();globalThis.opts={now};
     globalThis.event=(productId,completionKey)=>D.createEvent({productId,activityType:D.QUALIFYING_ACTIVITIES[productId],completionKey,completedAt},{now});
     globalThis.record=async (productId,key)=>store.record(await event(productId,key),opts);
@@ -62,13 +62,13 @@ try{
    pass(engine,'transaction abort never returns recorded or persists a partial write');
    // Reload + third path verifies durable same-partition read.
    await b.reload();
-   const fresh=await b.evaluate(async now=>(await import('/daily-touch/1.0.0/index.mjs')).createIndexedDBStore().read({now}),baseNow);
+   const fresh=await b.evaluate(async now=>(await import('/dist/compatibility/registry-2.0.0/daily-touch/1.0.0/index.mjs')).createIndexedDBStore().read({now}),baseNow);
    assert.equal(fresh.summary.totalActivities,25);
    pass(engine,'reload and independent path sees committed event history');
    const isolated=await browser.newContext();
    try{
     const p=await isolated.newPage();await p.goto(origin+'/fixture/isolated/');
-    const r=await p.evaluate(async now=>(await import('/daily-touch/1.0.0/index.mjs')).createIndexedDBStore().read({now}),baseNow);
+    const r=await p.evaluate(async now=>(await import('/dist/compatibility/registry-2.0.0/daily-touch/1.0.0/index.mjs')).createIndexedDBStore().read({now}),baseNow);
     assert.equal(r.summary.totalActivities,0);
    }finally{await isolated.close();}
    pass(engine,'separate browser storage context does not share history');

@@ -43,6 +43,7 @@ export function validateRegistry(r){
   fail(typeof p.visible==="boolean"&&validString(p.descriptor),"Invalid visibility/descriptor "+p.id);
   fail(Object.hasOwn(r.statuses,p.status)&&validString(r.statuses[p.status]),"Unknown status "+p.id);
   fail(validUrl(p.productionUrl)&&validUrl(p.previewUrl)&&validUrl(p.evidence),"Invalid URL "+p.id);
+  fail(p.status!=="legacy-preview"||(!p.visible&&!p.productionUrl&&!!p.previewUrl),"Legacy record must be hidden with direct preview only: "+p.id);
   fail(p.status!=="coming-soon"||(!p.productionUrl&&!p.previewUrl),"Coming Soon must not launch "+p.id);
   fail(!["live","existing-capability","existing-service"].includes(p.status)||!!p.productionUrl,"Missing public destination "+p.id);
   fail(!["playable-preview","product-preview"].includes(p.status)||(!p.productionUrl&&!!p.previewUrl),"Preview mislabeled or missing URL "+p.id);
@@ -53,6 +54,11 @@ export function validateRegistry(r){
  const home=r.products.find(p=>p.id===r.brand?.homeId);
  fail(!!home&&home.pillar===null&&home.type==="website"&&home.visible,"Missing master destination");
  const allowed=r.menuProductIds;
+ const arena=r.products.find(p=>p.id==="tipwars-arena"),legacy=r.products.find(p=>p.id==="tipwars");
+ if(r.registryVersion==="2.1.0"){
+  fail(arena?.visible===true&&arena.name==="TIPWars"&&arena.descriptor==="The Range Arena"&&arena.pillar==="games"&&arena.type==="game"&&arena.theme==="competition"&&arena.status==="playable-preview"&&arena.previewUrl==="https://gavinolearygh.github.io/TIPWars/"&&arena.productionUrl===null&&Array.isArray(allowed)&&allowed.includes("tipwars-arena"),"Invalid Arena identity");
+  fail(legacy?.status==="legacy-preview"&&legacy.visible===false&&legacy.pillar==="games"&&legacy.previewUrl==="https://gavinolearygh.github.io/TIPWars/legacy.html"&&Array.isArray(allowed)&&!allowed.includes("tipwars"),"Invalid retired campaign identity");
+ }
  fail(Array.isArray(allowed)&&allowed.length>0&&new Set(allowed).size===allowed.length,"Invalid menu membership");
  if(v2&&Array.isArray(allowed))for(const id of allowed){
   const p=r.products.find(p=>p.id===id);
@@ -67,6 +73,11 @@ export function destination(product,environment="public"){
  if(product.status==="coming-soon"||!product.visible)return null;
  if(environment==="test")return product.previewUrl??product.productionUrl;
  return product.productionUrl??product.previewUrl;
+}
+
+// Explicit compatibility binding, never a public launcher.
+export function legacyCompatibilityDestination(product){
+ return product?.id==="tipwars"&&product.status==="legacy-preview"&&product.visible===false&&product.productionUrl===null&&product.previewUrl==="https://gavinolearygh.github.io/TIPWars/legacy.html"?product.previewUrl:null;
 }
 
 export function menuModel(registry,currentId,environment="public"){

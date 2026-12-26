@@ -16,7 +16,7 @@ function find(node,predicate){if(predicate(node))return node;for(const child of 
 import {registry} from "../registry/products.generated.mjs";
 function all(node,predicate){return [ ...(predicate(node)?[node]:[]), ...node.children.flatMap(c=>all(c,predicate)) ];}
 function content(node){return node.textContent+node.children.map(content).join("");}
-for(const currentId of ["tipdaily","tiplinks","tippuzzle"])test("four-pillar rendered menu: "+currentId,()=>{
+for(const currentId of ["tipdaily","tiplinks","tippuzzle","tipwars-arena"])test("four-pillar rendered menu: "+currentId,()=>{
  const {doc,root}=fixture();
  const header=mountProductHeader(root,{currentId,environment:"test",homeHref:"./"});
  const identity=find(root,n=>n.className==="tip-app-header__identity");

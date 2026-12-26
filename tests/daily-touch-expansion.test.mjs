@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import * as V1 from '../daily-touch/1.0.0/index.mjs';
-import * as D from '../daily-touch/1.1.0/index.mjs';
+import * as V1 from '../dist/compatibility/registry-2.0.0/daily-touch/1.0.0/index.mjs';
+import * as D from '../dist/compatibility/registry-2.0.0/daily-touch/1.1.0/index.mjs';
 const now=Date.parse('2027-03-18T20:00:00.000Z'), opts={now};
 const completedAt='2027-03-18T15:00:00.000Z';
 const base={directUserAction:true,newCompletion:true,persistedAndValidated:true,normalExperience:true,completionKey:'synthetic-one',completedAt};
@@ -84,8 +84,8 @@ test('protected V1.0 contract exact bytes, additive schemas and bundle manifest'
  const baseline=JSON.parse(await readFile(new URL('../daily-touch/1.1.0/fixtures/protected-v1.json',import.meta.url)));
  for(const [path,hash] of Object.entries(baseline.sha256))assert.equal(createHash('sha256').update(await readFile(new URL('../'+path,import.meta.url))).digest('hex'),hash,path);
  const m=JSON.parse(await readFile(new URL('../dist/bundle-manifest.json',import.meta.url)));
- assert.deepEqual(m.dailyTouchCompatibleVersions,['1.0.0','1.1.0']);assert.equal(m.dailyTouchVersion,'1.1.0');assert.equal(m.tipCoreVersion,'0.7.0');
- assert.equal(m.registryVersion,'2.0.0');assert.equal(m.activityStatusVersion,'1.2.0');assert.equal(m.courseContractVersion,'1.0.0');
+ assert.deepEqual(m.dailyTouchCompatibleVersions,['1.0.0','1.1.0','1.2.0']);assert.equal(m.dailyTouchVersion,'1.2.0');assert.equal(m.tipCoreVersion,'0.8.0');
+ assert.equal(m.registryVersion,'2.1.0');assert.equal(m.activityStatusVersion,'1.2.0');assert.equal(m.courseContractVersion,'1.0.0');
  const schema=JSON.parse(await readFile(new URL('../daily-touch/1.1.0/schemas/event.schema.json',import.meta.url)));
  assert.equal(schema.oneOf.length,9);
  for(const [id,types] of Object.entries(D.QUALIFYING_ACTIVITIES))for(const type of [].concat(types)){

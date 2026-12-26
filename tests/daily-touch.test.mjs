@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import * as D from '../daily-touch/1.0.0/index.mjs';
-import {registry} from '../registry/products.generated.mjs';
+import * as D from '../dist/compatibility/registry-2.0.0/daily-touch/1.0.0/index.mjs';
+import {registry} from '../dist/compatibility/registry-2.0.0/registry/products.generated.mjs';
 import {ACTIVITY_VERSION,ACTIVITY_PRODUCTS,activityKey,publishActivity,readActivity} from '../activity/status-v1.mjs';
 const now=Date.parse('2027-03-17T16:00:00.000Z'), opts={now};
 const iso='2027-03-16T16:00:00.000Z';
@@ -162,15 +162,15 @@ test('Activity Status 1.2.0 keys and behaviour remain independent',async()=>{
 });
 test('distribution contains versioned schema, adapters, fixtures and storage, with original pins',async()=>{
  const m=JSON.parse(await readFile(new URL('../dist/bundle-manifest.json',import.meta.url)));
- assert.equal(m.tipCoreVersion,'0.7.0');assert.equal(m.dailyTouchVersion,'1.1.0');assert.equal(m.registryVersion,'2.0.0');assert.equal(m.activityStatusVersion,'1.2.0');
- for(const file of ['index.mjs','schemas/event.schema.json','adapters.mjs','store.mjs','fixtures/pilot-participation.json']) assert.match(m.sha256['daily-touch/1.0.0/'+file],/^[a-f0-9]{64}$/);
+ assert.equal(m.tipCoreVersion,'0.8.0');assert.equal(m.dailyTouchVersion,'1.2.0');assert.equal(m.registryVersion,'2.1.0');assert.equal(m.activityStatusVersion,'1.2.0');
+ for(const file of ['index.mjs','schemas/event.schema.json','adapters.mjs','store.mjs','fixtures/pilot-participation.json']) assert.match(m.sha256['compatibility/registry-2.0.0/daily-touch/1.0.0/'+file],/^[a-f0-9]{64}$/);
 });
 
 test('previous 0.4.0 runtime, registry, design, course, activity and compliance bytes protected',async()=>{
  const baseline=JSON.parse(await readFile(new URL('../daily-touch/1.0.0/fixtures/protected-baseline.json',import.meta.url)));
  assert.equal(baseline.baselineCommit,'866f4a9bfce9e206a2914cb50374f9b5ba4ddce8');
  for(const [path,hash] of Object.entries(baseline.sha256)){
-  const raw=await readFile(new URL('../'+path,import.meta.url));
+  const raw=await readFile(new URL('../'+(path.startsWith('registry/')&&['products.json','products.schema.json','registry.mjs'].includes(path.slice(9))?'registry/2.0.0/'+path.slice(9):path),import.meta.url));
   const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),b=>b.toString(16).padStart(2,'0')).join('');
   assert.equal(actual,hash,path);
  }

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {registry} from '../registry/products.generated.mjs';
+import {registry} from '../dist/compatibility/registry-2.0.0/registry/products.generated.mjs';
 const ledger=JSON.parse(readFileSync(new URL('../compliance/consumers.json',import.meta.url)));
 test('consumer compliance register contains the hub and all approved launchers, no extra products',()=>{
  assert.equal(ledger.schemaVersion,'1.0.0');

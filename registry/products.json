@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.0.0",
-  "registryVersion": "2.0.0",
-  "asOf": "2026-12-24",
+  "registryVersion": "2.1.0",
+  "asOf": "2026-12-26",
   "designSystemVersion": "1.1.0",
-  "evidenceNote": "Four approved customer-facing pillars; nine ordered product launchers. Existing product destinations, statuses and themes remain pinned to their established evidence. TIPLinks launches its verified 18-hole independent practice preview; no production URL. TIPDaily Springhaven retains its legacy technical identity and URLs. Website, Special Events and TGN remain non-launcher records. No consumer deployment; production freeze through TIPmas.",
+  "evidenceNote": "Four approved customer-facing pillars; nine ordered product launchers. Existing product destinations, statuses and themes remain pinned to their established evidence. TIPLinks launches its verified 18-hole independent practice preview; no production URL. TIPDaily Springhaven retains its legacy technical identity and URLs. Website, Special Events and TGN remain non-launcher records. No consumer deployment; production freeze through TIPmas. TIPWars Range Arena replaces the legacy campaign launcher; historical tipwars is retained but hidden. TIPTour adoption remains pending.",
   "brand": {
     "name": "The Irish Par",
     "tagline": "Golf. Beyond the Course.",
@@ -42,7 +42,8 @@
     "product-preview": "Product Preview",
     "coming-soon": "Coming Soon",
     "existing-capability": "Existing capability",
-    "existing-service": "Existing service offering"
+    "existing-service": "Existing service offering",
+    "legacy-preview": "Legacy Preview"
   },
   "products": [
     {
@@ -104,8 +105,27 @@
     },
     {
       "id": "tipwars",
-      "name": "TIPWars",
+      "name": "TIPWars (Legacy)",
       "descriptor": "Golf Strategy Simulation",
+      "pillar": "games",
+      "type": "game",
+      "theme": "competition",
+      "order": 99,
+      "visible": false,
+      "status": "legacy-preview",
+      "productionUrl": null,
+      "previewUrl": "https://gavinolearygh.github.io/TIPWars/legacy.html",
+      "repository": "GavinOLearyGH/TIPWars",
+      "sourcePath": "legacy.html",
+      "productVersion": "Preserved legacy campaign (Arena V0.1C.4)",
+      "sourceCommit": "fb7b73a3cd78471df11ad475a3508e01c14c454a",
+      "evidence": "https://github.com/GavinOLearyGH/TIPWars/actions/runs/52004516017",
+      "note": "Original tipwars technical identity retained for campaign saves, official competition, historical Daily Touch and Activity Status. Direct compatibility only; no public launcher. Prior 2.0.0 evidence retained in registry/2.0.0."
+    },
+    {
+      "id": "tipwars-arena",
+      "name": "TIPWars",
+      "descriptor": "The Range Arena",
       "pillar": "games",
       "type": "game",
       "theme": "competition",
@@ -115,11 +135,11 @@
       "productionUrl": null,
       "previewUrl": "https://gavinolearygh.github.io/TIPWars/",
       "repository": "GavinOLearyGH/TIPWars",
-      "sourcePath": ".",
-      "productVersion": "0.26.1",
-      "sourceCommit": "9717a64595ba87fc38de9d04a29b43215a974a37",
-      "evidence": "https://github.com/GavinOLearyGH/TIPWars/actions/runs/50357240254",
-      "note": "Phase 4 preview-only navigation alignment on original product version; TIPCore 0.1.0 and Registry 1.0.0 pinned. No gameplay, content or saved data changes."
+      "sourcePath": "range-arena/",
+      "productVersion": "0.1C.4",
+      "sourceCommit": "fb7b73a3cd78471df11ad475a3508e01c14c454a",
+      "evidence": "https://github.com/GavinOLearyGH/TIPWars/actions/runs/52004516017",
+      "note": "Approved public Range Arena preview; no production URL, no Resume. Daily Touch producer adoption pending."
     },
     {
       "id": "tipdots",
@@ -277,7 +297,7 @@
   "menuProductIds": [
     "tiplinks",
     "tipdaily",
-    "tipwars",
+    "tipwars-arena",
     "tipdots",
     "tippuzzle",
     "tipstudio",

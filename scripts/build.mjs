@@ -5,7 +5,7 @@ import {join,relative} from "node:path";
 import {ACTIVITY_VERSION} from "../activity/status-v1.mjs";
 import {COURSE_CONTRACT_VERSION} from "../course/1.0.0/index.mjs";
 import {validateRegistry} from "../registry/registry.mjs";
-import {DAILY_TOUCH_VERSION} from "../daily-touch/1.1.0/version.mjs";
+import {DAILY_TOUCH_VERSION} from "../daily-touch/1.2.0/version.mjs";
 import {GOLF_SYMBOL_VERSION,GOLF_SYMBOL_CATALOG,validateGolfSymbolCatalog} from "../golf-symbols/1.0.0/catalog.mjs";
 const symbolErrors=validateGolfSymbolCatalog(GOLF_SYMBOL_CATALOG);if(symbolErrors.length)throw new Error(symbolErrors.join("\n"));
 const root=fileURLToPath(new URL("../",import.meta.url)),dist=join(root,"dist"),registry=JSON.parse(await readFile(join(root,"registry/products.json"),"utf8"));
@@ -16,9 +16,19 @@ await rm(dist,{recursive:true,force:true});
 await mkdir(dist,{recursive:true});
 for(const folder of ["registry","design","components","assets","templates","demo","activity","course","daily-touch","golf-symbols","docs"])await cp(join(root,folder),join(dist,folder),{recursive:true});
 for(const file of ["README.md","CHANGELOG.md","package.json"])await cp(join(root,file),join(dist,file));
+// Keep old reader bytes with the exact registry they were built against.
+const compatibility=join(dist,"compatibility","registry-2.0.0");
+await mkdir(join(compatibility,"registry"),{recursive:true});
+await cp(join(root,"registry","2.0.0"),join(compatibility,"registry"),{recursive:true});
+const prior=JSON.parse(await readFile(join(compatibility,"registry","products.json"),"utf8"));
+await writeFile(join(compatibility,"registry","products.generated.mjs"),"export const registry = "+JSON.stringify(prior,null,2)+";\n");
+for(const version of ["1.0.0","1.1.0"]){
+ await cp(join(root,"daily-touch",version),join(compatibility,"daily-touch",version),{recursive:true});
+ await rm(join(dist,"daily-touch",version),{recursive:true,force:true});
+}
 await writeFile(join(dist,"golf-symbols",GOLF_SYMBOL_VERSION,"catalog.json"),JSON.stringify(GOLF_SYMBOL_CATALOG,null,2)+"\n");
 const hashes={};async function walk(dir){for(const e of (await readdir(dir,{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))){const path=join(dir,e.name);if(e.isDirectory())await walk(path);else hashes[relative(dist,path).split("\\").join("/")]=createHash("sha256").update(await readFile(path)).digest("hex")}}
 await walk(dist);
 const version=JSON.parse(await readFile(join(root,"package.json"),"utf8")).version;
-await writeFile(join(dist,"bundle-manifest.json"),JSON.stringify({tipCoreVersion:version,registryVersion:registry.registryVersion,registrySchemaVersion:registry.schemaVersion,designSystemVersion:registry.designSystemVersion,courseContractVersion:COURSE_CONTRACT_VERSION,activityStatusVersion:ACTIVITY_VERSION,dailyTouchVersion:DAILY_TOUCH_VERSION,dailyTouchCompatibleVersions:["1.0.0","1.1.0"],golfSymbolVersion:GOLF_SYMBOL_VERSION,sha256:hashes},null,2)+"\n");
+await writeFile(join(dist,"bundle-manifest.json"),JSON.stringify({tipCoreVersion:version,registryVersion:registry.registryVersion,registrySchemaVersion:registry.schemaVersion,designSystemVersion:registry.designSystemVersion,courseContractVersion:COURSE_CONTRACT_VERSION,activityStatusVersion:ACTIVITY_VERSION,dailyTouchVersion:DAILY_TOUCH_VERSION,dailyTouchCompatibleVersions:["1.0.0","1.1.0","1.2.0"],legacyDailyTouchBundle:"compatibility/registry-2.0.0",golfSymbolVersion:GOLF_SYMBOL_VERSION,sha256:hashes},null,2)+"\n");
 console.log("Generated local bundle at dist/; no deployment performed.");

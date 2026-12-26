@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 import {createHash} from "node:crypto";
+import {registry as baselineRegistry} from "../dist/compatibility/registry-2.0.0/registry/products.generated.mjs";
 import {registry} from "../registry/products.generated.mjs";
 import {destination,menuModel,validateRegistry} from "../registry/registry.mjs";
 import {validateRegistry as validateLegacy,menuModel as legacyMenu} from "./fixtures/legacy-0.1.7/registry/registry.mjs";
@@ -11,22 +12,22 @@ import {ACTIVITY_PRODUCTS,ACTIVITY_VERSION,readProductActivity,activityKey} from
 const old=JSON.parse(await readFile(new URL("./fixtures/registry-1.3.0/products.json",import.meta.url)));
 const byId=(r,id)=>r.products.find(p=>p.id===id);
 const names=["TIPGolf","TIPGames","TIPStudio","TIPTraining"];
-const ids=["tiplinks","tipdaily","tipwars","tipdots","tippuzzle","tipstudio","tipcoach","tip7","tip9"];
+const ids=["tiplinks","tipdaily","tipwars-arena","tipdots","tippuzzle","tipstudio","tipcoach","tip7","tip9"];
 const projection=registryForHost(registry,PREVIEW_HOST);
 const flat=(r,id,env)=>menuModel(r,id,env).groups.flatMap(g=>g.products);
 
 test("registry 2.0.0 changes only expressly approved fields on every pre-existing record",()=>{
  assert.equal(registry.schemaVersion,"2.0.0");
- assert.deepEqual(registry.menuProductIds,ids);
+ assert.deepEqual(baselineRegistry.menuProductIds,ids.map(id=>id==="tipwars-arena"?"tipwars":id));
  for(const p of old.products){
   const expected={...p};
   if(p.id==="tipdaily")Object.assign(expected,{name:"TIPDaily Springhaven",pillar:"golf",order:2});
   if(["special-events","tgn"].includes(p.id))expected.pillar=null;
-  assert.deepEqual(byId(registry,p.id),expected,p.id);
-  for(const env of ["public","test"])assert.equal(destination(byId(registry,p.id),env),destination(p,env),p.id+" "+env);
+  assert.deepEqual(byId(baselineRegistry,p.id),expected,p.id);
+  for(const env of ["public","test"])assert.equal(destination(byId(baselineRegistry,p.id),env),destination(p,env),p.id+" "+env);
  }
- for(const k of ["brand","statuses","designSystemVersion"])assert.deepEqual(registry[k],old[k]);
- assert.equal(registry.products.length,old.products.length+1);
+ for(const k of ["brand","statuses","designSystemVersion"])assert.deepEqual(baselineRegistry[k],old[k]);
+ assert.equal(baselineRegistry.products.length,old.products.length+1);
 });
 test("TIPLinks is a separate preview-only course; no inferred production URL or official activity",()=>{
  const p=byId(registry,"tiplinks");

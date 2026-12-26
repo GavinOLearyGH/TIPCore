@@ -1,0 +1,13 @@
+{
+  "source": "Synthetic facts matching the Range Arena engine view at fb7b73a3cd78471df11ad475a3508e01c14c454a; not actual player activity.",
+  "common": {
+    "directUserAction": true, "newCompletion": true, "persistedAndValidated": true,
+    "normalExperience": true, "restored": false, "mode": "normal-match",
+    "phase": "complete", "turn": null, "finalReply": false
+  },
+  "cases": [
+    {"format":"play-3","outcome":"player","previousPhase":"playing","playerShots":12,"tipShots":12,"playerFound":9,"tipFound":7,"previousRevision":23,"revision":24,"completionKey":"match-a","completedAt":"2027-03-13T23:59:00.000Z"},
+    {"format":"play-3","outcome":"tip","previousPhase":"final-reply","playerShots":14,"tipShots":14,"playerFound":8,"tipFound":9,"previousRevision":27,"revision":28,"completionKey":"match-b","completedAt":"2027-03-14T05:00:00.000Z"},
+    {"format":"front-nine","outcome":"halved","previousPhase":"final-reply","playerShots":30,"tipShots":30,"playerFound":27,"tipFound":27,"previousRevision":59,"revision":60,"completionKey":"match-c","completedAt":"2027-03-15T04:00:00.000Z"}
+  ]
+}

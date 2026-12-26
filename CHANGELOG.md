@@ -1,3 +1,9 @@
+# 0.8.0 — TIPWars product identity transition (2026-12-26)
+
+- Registry 2.1.0: replace public campaign launcher with TIPWars — The Range Arena (tipwars-arena), preserve hidden original tipwars with explicit legacy preview binding; no TIPTour discovery. Four pillars, nine public launchers. Other records unchanged; archive exact Registry 2.0.0 bytes.
+- Daily Touch 1.2.0: explicit historical identity/ordering independent of discovery; unchanged v1.0/v1.1 wire records, SHA-256 IDs, ledger and ET calendar. Arena match-completed adapter for fully resolved new Play 3/Play 9 matches, including win/loss/half and validated completion receipt; no gameplay integration.
+- Preserve Activity Status, Golf Symbols, course/design/components, historical compliance and previous runtimes. Package old readers with exact registry 2.0.0; protect original bytes. Mixed ledger, rejection, DST, concurrency and registry/menu tests. Reader-first Clubhouse and TIPWars handoffs; no consumer or production changes.
+
 # 0.7.0 — Shared Golf Symbol Library 1.0.0 (2026-12-26)
 
 - Add pinned, presentation-only TIPDots symbol catalog (nine source-preserved definitions plus Lab-proposed Tee), portable schema/JSON, local SVG fallback, literal glyph and text modes, theme aliases/non-colour distinctions, reference demo and automated compatibility/browser checks.

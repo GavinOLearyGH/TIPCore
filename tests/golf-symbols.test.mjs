@@ -4,9 +4,9 @@ import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {GOLF_SYMBOL_VERSION,GOLF_SYMBOLS,GOLF_SYMBOL_CATALOG,getGolfSymbol,validateGolfSymbolCatalog,renderGolfSymbol} from '../golf-symbols/1.0.0/index.mjs';
 import {GOLF_SYMBOL_VECTORS} from '../golf-symbols/1.0.0/vectors.mjs';
-import {registry} from '../registry/products.generated.mjs';
+import {registry} from '../dist/compatibility/registry-2.0.0/registry/products.generated.mjs';
 import {ACTIVITY_PRODUCTS,ACTIVITY_VERSION} from '../activity/status-v1.mjs';
-import {DAILY_TOUCH_VERSION,activityTypesFor,validateEvent,createEvent,summarize} from '../daily-touch/1.1.0/index.mjs';
+import {DAILY_TOUCH_VERSION,activityTypesFor,validateEvent,createEvent,summarize} from '../dist/compatibility/registry-2.0.0/daily-touch/1.1.0/index.mjs';
 const file=async path=>readFile(new URL('../'+path,import.meta.url));
 const json=async path=>JSON.parse(await file(path));
 const base='golf-symbols/1.0.0/';
@@ -79,12 +79,12 @@ test('proposal is not a launcher/producer: canonical nine and existing TIPWars p
 test('pre-0.7.0 protected contracts, registry, design, compliance, templates and demo byte hashes',async()=>{
  const prior=await json(base+'fixtures/protected-v060.json');
  assert.equal(prior.baselineCommit,'90742ca6af1aefd2ae278f22c191b10de22aaaf1');
- for(const [path,hash] of Object.entries(prior.sha256))assert.equal(createHash('sha256').update(await file(path)).digest('hex'),hash,path);
+ for(const [path,hash] of Object.entries(prior.sha256))assert.equal(createHash('sha256').update(await file(path.startsWith('registry/')&&['products.json','products.schema.json','registry.mjs'].includes(path.slice(9))?'registry/2.0.0/'+path.slice(9):path)).digest('hex'),hash,path);
 });
 test('local distribution includes portable JSON, schema, modules, CSS, documentation and pin',async()=>{
  const m=await json('dist/bundle-manifest.json');
- assert.equal(m.tipCoreVersion,'0.7.0');assert.equal(m.golfSymbolVersion,'1.0.0');assert.equal(m.registryVersion,'2.0.0');
- assert.equal(m.activityStatusVersion,'1.2.0');assert.equal(m.dailyTouchVersion,'1.1.0');
+ assert.equal(m.tipCoreVersion,'0.8.0');assert.equal(m.golfSymbolVersion,'1.0.0');assert.equal(m.registryVersion,'2.1.0');
+ assert.equal(m.activityStatusVersion,'1.2.0');assert.equal(m.dailyTouchVersion,'1.2.0');
  assert.deepEqual(await json('dist/'+base+'catalog.json'),GOLF_SYMBOL_CATALOG);
  for(const path of ['catalog.json','catalog.mjs','vectors.mjs','index.mjs','symbols.css','README.md','schemas/catalog.schema.json']){
   const target=base+path;assert.equal(m.sha256[target],createHash('sha256').update(await file('dist/'+target)).digest('hex'),target);
