@@ -1,0 +1,84 @@
+{
+  "description": "Synthetic mixed-version participation crossing spring DST, no player data",
+  "now": 1805227200000,
+  "events": [
+    {
+      "contractVersion": "1.0.0",
+      "eventId": "tip7:7613498ed9ca06576e2476be90dabe7bd0adf0843d0a5a3e73f4a2f4414662cf",
+      "productId": "tip7",
+      "pillarId": "tipos",
+      "activityType": "guided-session-completed",
+      "completedAt": "2027-03-14T04:50:00.000Z",
+      "participationDate": "2027-03-13"
+    },
+    {
+      "contractVersion": "1.0.0",
+      "eventId": "tipdots:c7e9d1c7b6f3b3308a1e7196ee93e84e208fa2c3e2a76450f5b09ac395a1b15e",
+      "productId": "tipdots",
+      "pillarId": "games",
+      "activityType": "hole-completed",
+      "completedAt": "2027-03-14T05:01:00.000Z",
+      "participationDate": "2027-03-14"
+    },
+    {
+      "contractVersion": "1.0.0",
+      "eventId": "tippuzzle:1387c7473ec6d380e94bbd2f339454c2469e7e0616be13b0c143b64f7ceab7d2",
+      "productId": "tippuzzle",
+      "pillarId": "games",
+      "activityType": "daily-puzzle-completed",
+      "completedAt": "2027-03-14T14:00:00.000Z",
+      "participationDate": "2027-03-14"
+    },
+    {
+      "contractVersion": "1.1.0",
+      "eventId": "tiplinks:0305cf297f44ca98c6dccc6475ad956b845b0631083eac41e7a2a985ecfd1a64",
+      "productId": "tiplinks",
+      "pillarId": "golf",
+      "activityType": "hole-completed",
+      "completedAt": "2027-03-15T03:59:59.999Z",
+      "participationDate": "2027-03-14"
+    },
+    {
+      "contractVersion": "1.1.0",
+      "eventId": "tipdaily:b60fd0e17cf03a6f2ec28496e28a4169e83911a659cb1cdc8b2ba0e4d4cb01aa",
+      "productId": "tipdaily",
+      "pillarId": "golf",
+      "activityType": "daily-challenge-hole-completed",
+      "completedAt": "2027-03-15T04:00:00.000Z",
+      "participationDate": "2027-03-15"
+    },
+    {
+      "contractVersion": "1.1.0",
+      "eventId": "tipwars:e195107eaddc5a2a53af004063ccafbc5508c004586874ce837d1b914a91bdf8",
+      "productId": "tipwars",
+      "pillarId": "games",
+      "activityType": "campaign-day-completed",
+      "completedAt": "2027-03-15T15:00:00.000Z",
+      "participationDate": "2027-03-15"
+    },
+    {
+      "contractVersion": "1.1.0",
+      "eventId": "tipcoach:a63d9c5a379e1dea122381eac7bbe815eb2dd1bf28b4be33457ef969ededbd88",
+      "productId": "tipcoach",
+      "pillarId": "tipos",
+      "activityType": "coaching-journal-entry",
+      "completedAt": "2027-03-16T14:00:00.000Z",
+      "participationDate": "2027-03-16"
+    },
+    {
+      "contractVersion": "1.1.0",
+      "eventId": "tip9:b40cb6196ed6b14f491d72289e9a108cdd7dd662aabc43914d4fa8f1940bb83b",
+      "productId": "tip9",
+      "pillarId": "tipos",
+      "activityType": "practice-session-completed",
+      "completedAt": "2027-03-16T18:00:00.000Z",
+      "participationDate": "2027-03-16"
+    }
+  ],
+  "expected": {
+    "days": 4,
+    "activities": 8,
+    "streak": 4,
+    "products": 8
+  }
+}

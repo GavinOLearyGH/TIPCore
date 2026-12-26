@@ -1,3 +1,9 @@
+# 0.6.0 — Daily Touch Ecosystem Expansion (2026-12-26)
+
+- Add backward-compatible Daily Touch 1.1.0 reader and five producer reference adapters; TIPCoach has two mutually exclusive event types. Eight products across three participating pillars, no TIPStudio activity.
+- Keep original 1.0.0 contract bytes, pilot event wire versions and keys, same IndexedDB v1, ET clock/streak behavior, no migration or cross-context sync. Registry 2.0.0, Activity Status 1.2.0, Course Data 1.0.0 and Design 1.1.0 remain unchanged.
+- Add exact source audit, qualification matrix, reader-first adoption sequence, five product prompts, Clubhouse compatibility handoff, mixed-version tests and browser transaction verification. No consuming product or production deployment. Springhaven/TIPmas protected.
+
 # 0.5.0 — Daily Touch Contract 1.0.0 (2026-12-26)
 
 - Add strict minimal local qualification event schema and semantic validation, stable namespaced completion identity, ET civil-day/DST, deduplication and daily/weekly/streak summaries.

@@ -1,6 +1,6 @@
 # TIPCore — The Irish Par
 
-Internal shared technical foundation, **0.5.0** (Daily Touch **1.0.0**, Master Product Registry and schema **2.0.0**, Activity Status **1.2.0**, Course Data Contract **1.0.0**, Design System **1.1.0**). Four customer-facing pillars: TIPGolf · TIPGames · TIPStudio · TIPTraining. Nine customer-facing launchers. Existing apps retain their independently tested pins; the navigation rollout is complete on the ten application previews. Further releases require separate approval.
+Internal shared technical foundation, **0.6.0** (Daily Touch **1.1.0**, compatible with 1.0.0 pilots, Master Product Registry and schema **2.0.0**, Activity Status **1.2.0**, Course Data Contract **1.0.0**, Design System **1.1.0**). Four customer-facing pillars: TIPGolf · TIPGames · TIPStudio · TIPTraining. Nine customer-facing launchers. Existing apps retain their independently tested pins; the navigation rollout is complete on the ten application previews. Further releases require separate approval.
 
 One ecosystem. Four pillars. Independent products. Shared standards.
 
@@ -69,3 +69,8 @@ See the [Consumer Compliance Register](docs/architecture/Consumer-Compliance-Reg
 ### Daily Touch (0.5.0, 26 December 2026)
 
 [Daily Touch Contract 1.0.0](daily-touch/1.0.0/README.md) · [Technical audit and architecture](docs/architecture/daily-touch/Daily-Touch-architecture.md) · [TIPClubhouse V0.5A handoff](docs/architecture/daily-touch/TIPClubhouse-V0.5A-handoff.md). Opt-in local participation events, strict ET clock/streak calculation, transactional IndexedDB adapter and three synthetic reference producer adapters. No consumer is integrated or deployed. Independent adoption prompts: [TIPPuzzle](docs/architecture/daily-touch/TIPPuzzle-adoption.md), [TIPDots](docs/architecture/daily-touch/TIPDots-adoption.md), [TIP7](docs/architecture/daily-touch/TIP7-adoption.md). Navigation pin remains 0.4.0 / Registry 2.0.0; Activity Status 1.2.0, Course Data Contract 1.0.0 and Design System 1.1.0 are unchanged. Device storage partition/physical iOS install continuity is a separate gate. No authentication, shared backend, player data, live or Pages deployment.
+
+
+### Daily Touch ecosystem expansion (0.6.0, 26 December 2026)
+
+[Daily Touch Contract 1.1.0](daily-touch/1.1.0/README.md) · [Qualification matrix](docs/architecture/daily-touch/Daily-Touch-V1.1-qualification-matrix.md) · [Gated adoption sequence](docs/architecture/daily-touch/Daily-Touch-V1.1-adoption-roadmap.md). Eight eligible products across three participating pillars; TIPStudio remains an independent launcher but not a producer. Original 1.0.0 pilot wire records, identity namespace, ET rules and IndexedDB storage remain unchanged. Adopt expanded reader in TIPClubhouse first; no consumer deployment approved. Separate prompts: [TIPLinks](docs/architecture/daily-touch/TIPLinks-V1.1-adoption.md), [TIPDaily Springhaven](docs/architecture/daily-touch/TIPDaily-Springhaven-V1.1-adoption.md), [TIPWars](docs/architecture/daily-touch/TIPWars-V1.1-adoption.md), [TIPCoach](docs/architecture/daily-touch/TIPCoach-V1.1-adoption.md), [TIP9](docs/architecture/daily-touch/TIP9-V1.1-adoption.md), [TIPClubhouse compatibility](docs/architecture/daily-touch/TIPClubhouse-V0.5.1-compatibility-handoff.md).
