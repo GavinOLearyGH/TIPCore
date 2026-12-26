@@ -84,7 +84,7 @@ test('protected V1.0 contract exact bytes, additive schemas and bundle manifest'
  const baseline=JSON.parse(await readFile(new URL('../daily-touch/1.1.0/fixtures/protected-v1.json',import.meta.url)));
  for(const [path,hash] of Object.entries(baseline.sha256))assert.equal(createHash('sha256').update(await readFile(new URL('../'+path,import.meta.url))).digest('hex'),hash,path);
  const m=JSON.parse(await readFile(new URL('../dist/bundle-manifest.json',import.meta.url)));
- assert.deepEqual(m.dailyTouchCompatibleVersions,['1.0.0','1.1.0']);assert.equal(m.dailyTouchVersion,'1.1.0');assert.equal(m.tipCoreVersion,'0.6.0');
+ assert.deepEqual(m.dailyTouchCompatibleVersions,['1.0.0','1.1.0']);assert.equal(m.dailyTouchVersion,'1.1.0');assert.equal(m.tipCoreVersion,'0.7.0');
  assert.equal(m.registryVersion,'2.0.0');assert.equal(m.activityStatusVersion,'1.2.0');assert.equal(m.courseContractVersion,'1.0.0');
  const schema=JSON.parse(await readFile(new URL('../daily-touch/1.1.0/schemas/event.schema.json',import.meta.url)));
  assert.equal(schema.oneOf.length,9);

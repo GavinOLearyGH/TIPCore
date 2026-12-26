@@ -1,6 +1,6 @@
 # TIPCore — The Irish Par
 
-Internal shared technical foundation, **0.6.0** (Daily Touch **1.1.0**, compatible with 1.0.0 pilots, Master Product Registry and schema **2.0.0**, Activity Status **1.2.0**, Course Data Contract **1.0.0**, Design System **1.1.0**). Four customer-facing pillars: TIPGolf · TIPGames · TIPStudio · TIPTraining. Nine customer-facing launchers. Existing apps retain their independently tested pins; the navigation rollout is complete on the ten application previews. Further releases require separate approval.
+Internal shared technical foundation, **0.7.0** (Golf Symbol Library **1.0.0**, Daily Touch **1.1.0**, compatible with 1.0.0 pilots, Master Product Registry and schema **2.0.0**, Activity Status **1.2.0**, Course Data Contract **1.0.0**, Design System **1.1.0**). Four customer-facing pillars: TIPGolf · TIPGames · TIPStudio · TIPTraining. Nine customer-facing launchers. Existing apps retain their independently tested pins; the navigation rollout is complete on the ten application previews. Further releases require separate approval.
 
 One ecosystem. Four pillars. Independent products. Shared standards.
 
@@ -74,3 +74,8 @@ See the [Consumer Compliance Register](docs/architecture/Consumer-Compliance-Reg
 ### Daily Touch ecosystem expansion (0.6.0, 26 December 2026)
 
 [Daily Touch Contract 1.1.0](daily-touch/1.1.0/README.md) · [Qualification matrix](docs/architecture/daily-touch/Daily-Touch-V1.1-qualification-matrix.md) · [Gated adoption sequence](docs/architecture/daily-touch/Daily-Touch-V1.1-adoption-roadmap.md). Eight eligible products across three participating pillars; TIPStudio remains an independent launcher but not a producer. Original 1.0.0 pilot wire records, identity namespace, ET rules and IndexedDB storage remain unchanged. Adopt expanded reader in TIPClubhouse first; no consumer deployment approved. Separate prompts: [TIPLinks](docs/architecture/daily-touch/TIPLinks-V1.1-adoption.md), [TIPDaily Springhaven](docs/architecture/daily-touch/TIPDaily-Springhaven-V1.1-adoption.md), [TIPWars](docs/architecture/daily-touch/TIPWars-V1.1-adoption.md), [TIPCoach](docs/architecture/daily-touch/TIPCoach-V1.1-adoption.md), [TIP9](docs/architecture/daily-touch/TIP9-V1.1-adoption.md), [TIPClubhouse compatibility](docs/architecture/daily-touch/TIPClubhouse-V0.5.1-compatibility-handoff.md).
+
+
+### Shared Golf Symbol Library (0.7.0, 26 December 2026)
+
+[Golf Symbol Library 1.0.0](golf-symbols/1.0.0/README.md) · [Reference demo](demo/golf-symbols.html) · [TIPGames product identity transition proposal](docs/architecture/golf-symbols/TIPGames-product-transition.md). Nine exact TIPDots presentation identifiers plus proposed Tee. Independent dependency-free versioned catalog, schema, accessible opt-in renderer with local vector/glyph/text modes and theme aliases. No gameplay semantics or adoption. Registry 2.0.0, Activity Status 1.2.0, Daily Touch 1.1.0, Course Data 1.0.0, Design System 1.1.0, navigation, compliance and all previous runtime slices unchanged. Proposed [TIPTour](docs/architecture/golf-symbols/TIPTour-handoff.md) and [TIPWars Range Arena](docs/architecture/golf-symbols/TIPWars-Range-Arena-handoff.md) handoffs require separate approval; reserve existing tipwars identity, saves, links and history. No new launchers or deployment.

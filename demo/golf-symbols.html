@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-tip-theme="heritage">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Golf Symbol Library — TIPCore reference</title>
+<link rel="stylesheet" href="../design/tokens.css">
+<link rel="stylesheet" href="../golf-symbols/1.0.0/symbols.css">
+<style>
+body{margin:0;background:var(--tip-bg);color:var(--tip-text);font:1rem/1.5 var(--tip-font-ui)}
+main{max-width:46rem;margin:auto;padding:1rem;box-sizing:border-box}
+h1{font-size:1.5rem;margin:0 0 .5rem}
+h2{font-size:1rem;margin-block:1rem .5rem}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1rem 0}
+select{min-height:48px;font:inherit;color:var(--tip-text);background:var(--tip-surface);border:1px solid var(--tip-border-control);border-radius:4px}
+select:focus-visible{outline:3px solid var(--tip-focus);outline-offset:3px}
+.catalogue{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.5rem;list-style:none;padding:0}
+li{min-width:0}
+</style>
+</head>
+<body><main>
+<h1>Golf Symbol Library V1.0</h1>
+<p>Reference symbols and labels; not gameplay or a product launcher.</p>
+<div class="controls"><label for="theme">Theme</label><select id="theme"><option value="heritage">Heritage</option><option value="competition">Competition</option><option value="development">Development</option></select>
+<label for="mode">Rendering</label><select id="mode"><option value="vector">Vector fallback</option><option value="glyph">Original glyph</option><option value="label">Text only</option></select></div>
+<div id="catalogue"></div>
+</main>
+<script type="module">
+import {GOLF_SYMBOLS,renderGolfSymbol} from '../golf-symbols/1.0.0/index.mjs';
+const theme=document.querySelector('#theme'),mode=document.querySelector('#mode'),root=document.querySelector('#catalogue');
+function render(){
+ document.documentElement.dataset.tipTheme=theme.value;
+ root.replaceChildren();
+ for(const category of ['position','skill','trouble']){
+  const title=document.createElement('h2');title.textContent=category[0].toUpperCase()+category.slice(1);
+  const list=document.createElement('ul');list.className='catalogue';
+  for(const s of GOLF_SYMBOLS.filter(s=>s.category===category)){
+   const li=document.createElement('li');li.append(renderGolfSymbol(s.id,{mode:mode.value}));list.append(li);
+  }
+  root.append(title,list);
+ }
+}
+theme.addEventListener('change',render);mode.addEventListener('change',render);render();
+</script>
+</body></html>

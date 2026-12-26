@@ -1,3 +1,9 @@
+# 0.7.0 — Shared Golf Symbol Library 1.0.0 (2026-12-26)
+
+- Add pinned, presentation-only TIPDots symbol catalog (nine source-preserved definitions plus Lab-proposed Tee), portable schema/JSON, local SVG fallback, literal glyph and text modes, theme aliases/non-colour distinctions, reference demo and automated compatibility/browser checks.
+- Audit TIPWars V0.26.3, empty TIPTour repo, Strategy V1.7, Design System V1.1, and propose distinct future product IDs, save/Resume/Daily Touch compatibility and gated consumer adoption. No active registry changes.
+- Keep Registry 2.0.0, Activity Status 1.2.0, Daily Touch 1.1.0, Design System 1.1.0, Course Data 1.0.0 and prior runtime bytes unchanged. No consuming product or live deployment, migration or gameplay change.
+
 # 0.6.0 — Daily Touch Ecosystem Expansion (2026-12-26)
 
 - Add backward-compatible Daily Touch 1.1.0 reader and five producer reference adapters; TIPCoach has two mutually exclusive event types. Eight products across three participating pillars, no TIPStudio activity.

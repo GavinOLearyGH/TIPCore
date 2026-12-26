@@ -162,7 +162,7 @@ test('Activity Status 1.2.0 keys and behaviour remain independent',async()=>{
 });
 test('distribution contains versioned schema, adapters, fixtures and storage, with original pins',async()=>{
  const m=JSON.parse(await readFile(new URL('../dist/bundle-manifest.json',import.meta.url)));
- assert.equal(m.tipCoreVersion,'0.6.0');assert.equal(m.dailyTouchVersion,'1.1.0');assert.equal(m.registryVersion,'2.0.0');assert.equal(m.activityStatusVersion,'1.2.0');
+ assert.equal(m.tipCoreVersion,'0.7.0');assert.equal(m.dailyTouchVersion,'1.1.0');assert.equal(m.registryVersion,'2.0.0');assert.equal(m.activityStatusVersion,'1.2.0');
  for(const file of ['index.mjs','schemas/event.schema.json','adapters.mjs','store.mjs','fixtures/pilot-participation.json']) assert.match(m.sha256['daily-touch/1.0.0/'+file],/^[a-f0-9]{64}$/);
 });
 
