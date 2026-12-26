@@ -261,7 +261,8 @@ test('generated local distribution manifest includes exact course slice checksum
   // npm test can run without building; npm run check exercises dist assertions.
   let manifest;
   try{manifest=JSON.parse(await readFile(new URL('../dist/bundle-manifest.json',import.meta.url),'utf8'));}catch(e){if(e.code==='ENOENT'){t.skip('Run npm run check to generate distribution');return;}throw e;}
-  assert.equal(manifest.tipCoreVersion,'0.4.0');
+  assert.equal(manifest.tipCoreVersion,'0.5.0');
+  assert.equal(manifest.dailyTouchVersion,'1.0.0');
   assert.equal(manifest.courseContractVersion,'1.0.0');
   assert.equal(manifest.registryVersion,'2.0.0');
   assert.equal(manifest.registrySchemaVersion,'2.0.0');

@@ -1,3 +1,10 @@
+# 0.5.0 — Daily Touch Contract 1.0.0 (2026-12-26)
+
+- Add strict minimal local qualification event schema and semantic validation, stable namespaced completion identity, ET civil-day/DST, deduplication and daily/weekly/streak summaries.
+- Separate optional IndexedDB ledger with atomic insert-if-absent and explicit unavailable/partial results; no backend, auth, telemetry, sync, gameplay saves or cross-origin claims.
+- Three product-confirmed reference adapters and synthetic multi-day fixtures; only TIPPuzzle on-time daily solve, TIPDots normal completed hole, TIP7 full new guided session eligible. No app visits, Resume, backfill or archive/practice/skip-through credit.
+- Add local contract tests, real-browser storage workflow, technical audit and four formal adoption handoffs. No consumer adoption/deployment; exact existing registry, Activity Status, course, design and navigation runtime bytes unchanged.
+
 # 0.4.0 — Four-Pillar Ecosystem Architecture (2026-12-24)
 
 - Master Product Registry/schema 2.0.0: TIPGolf — Play the Course, TIPGames — Play the Game, TIPStudio — Build the Bag, TIPTraining — Build the Player; ordered nine launchers. Retain internal `games`, `studio`, `tipos`; add `golf`.

@@ -1,0 +1,26 @@
+name: Daily Touch browser verification
+on:
+  push:
+    paths:
+      - 'daily-touch/**'
+      - 'tests/daily-touch-browser.mjs'
+      - 'tests/daily-touch.test.mjs'
+      - 'registry/**'
+      - 'scripts/build.mjs'
+      - '.github/workflows/daily-touch.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  storage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run check
+      - run: npm install --no-save --no-package-lock --no-audit --no-fund playwright@1.55.0
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node tests/daily-touch-browser.mjs

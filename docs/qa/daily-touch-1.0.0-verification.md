@@ -1,0 +1,11 @@
+# Daily Touch 1.0.0 verification — 26 December 2026
+
+Local dependency-free `npm run check` on Node 24: **144 passed, zero failed**, comprising the original 122 plus 22 new Daily Touch tests. Checksummed build includes the new slice, schema, adapters and fixture as well as unchanged Activity Status 1.2.0, Registry 2.0.0, Course Data Contract 1.0.0, Design System 1.1.0. The new protected-baseline test verifies SHA-256 on all 73 tracked prior runtime/design/registry/course/activity/compliance paths against baseline 866f4a9bfce9e206a2914cb50374f9b5ba4ddce8. Existing foundation regression suite retained (only version/manifest expectation updated).
+
+Coverage: first completion, empty history, independent same-day products/pillars, duplicate/conflicting IDs, missed days/current/longest streak, seven-day view, leap/year boundary, ET midnight with both 23h/25h DST days and repeated hour, invalid/future/privacy-extra records, no backfill, unavailable or corrupt store, each pilot's eligibility guards, simulated combined multi-day participation, Activity Awareness independence and registry/manifest compatibility.
+
+Browser harness: `tests/daily-touch-browser.mjs` uses synthetic localhost fixtures, no actual product data. Configured [Daily Touch browser verification](../../.github/workflows/daily-touch.yml) for Chromium and WebKit (concurrent duplicate and distinct writes across product paths, durable reload, first-writer conflict, rolled-back transaction, isolated context, corrupted/denied storage). The local Chromium wrapper exists without an executable browser; local browser run could not launch. CI run evidence must be confirmed separately before consumer adoption.
+
+Physical iPhone Safari / Android Chrome browser vs installed Home Screen scopes: **not tested**. Must validate actual navigation storage partition, cached/installed context, cold starts, safe-area/focus, return from pilot and independent Resume before a cross-app habit promise. Same-origin browser fixture cannot prove iOS installed web app shared storage.
+
+All audits were read-only, as specified. No consumer changes, no production or Pages deploy, no live website, Springhaven, TIPmas or gameplay/player data access. Producer/Clubhouse integration and physical mobile testing require separate approval.
